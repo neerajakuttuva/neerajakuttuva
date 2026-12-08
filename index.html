@@ -99,7 +99,9 @@ nav { margin-left: auto; }
 @media (max-width: 360px) { .brand-name { font-size: 1.12rem; } .brand-tag { font-size: .54rem; letter-spacing: .05em; } .brand img { width: 34px; height: 34px; } }
 .brand em { color: var(--rose); }
 nav { display: flex; align-items: center; gap: 28px; }
-nav a { text-decoration: none; font-size: .9rem; color: var(--muted); position: relative; transition: color .2s ease; }
+nav a { text-decoration: none; font-size: .9rem; color: var(--muted); position: relative; transition: color .2s ease; white-space: nowrap; }
+.brand, .brand-tag, header.top .header-cta { white-space: nowrap; }
+.brand { flex: 0 0 auto; }
 nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 1px; background: var(--rose); transform: scaleX(0); transform-origin: left; transition: transform .3s var(--ease); }
 nav a:hover { color: var(--ink); }
 nav a:hover::after { transform: scaleX(1); }
@@ -111,7 +113,7 @@ header.top .header-cta { min-height: 42px; padding: 0 20px; }
 .menu-toggle span { transform: translateY(-3.5px); }
 header.top.open .menu-toggle span { transform: translateY(0) rotate(45deg); }
 header.top.open .menu-toggle span::before { transform: translateY(-7px) rotate(-90deg); }
-@media (max-width: 1180px) {
+@media (max-width: 1300px) {
   .menu-toggle { display: inline-flex; }
   .lang { margin-left: auto; }
   header.top a.header-cta { display: none; }
