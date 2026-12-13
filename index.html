@@ -133,7 +133,11 @@ header.top.open .menu-toggle span::before { transform: translateY(-7px) rotate(-
 
 @media (max-width: 560px) {
   header.top .wrap { gap: 12px; flex-wrap: wrap; }
-  .brand { gap: 10px; min-width: 0; }
+  .brand { gap: 10px; min-width: 0; flex: 0 1 auto; }
+  .brand-text { min-width: 0; }
+  .brand-name, .brand-tag { overflow: hidden; text-overflow: ellipsis; }
+  header.top .wrap { flex-wrap: nowrap; }
+  header.top.open .wrap { flex-wrap: wrap; }
   .brand img { width: 38px; height: 38px; }
   .brand-name { font-size: 1.28rem; white-space: nowrap; }
   .brand-tag { font-size: .58rem; letter-spacing: .08em; white-space: nowrap; }
@@ -288,7 +292,7 @@ footer .legal a:hover { color: var(--rose); border-color: var(--rose); }
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="logo-small.png" width="44" height="44" alt=""><span class="brand-text"><span class="brand-name">The <em>Lactation</em> Way</span><span class="brand-tag" data-i18n="brandTag">Breastfeeding counsellor</span></span></a>
+    <a class="brand" href="#top"><img src="logo-small.png?v=20261214" width="44" height="44" alt=""><span class="brand-text"><span class="brand-name">The <em>Lactation</em> Way</span><span class="brand-tag" data-i18n="brandTag">Breastfeeding counsellor</span></span></a>
     <nav id="mainnav" aria-label="Main">
       <a href="#services" data-i18n="navServices">Services</a>
       <a href="#how" data-i18n="navHow">How it works</a>
@@ -320,7 +324,7 @@ footer .legal a:hover { color: var(--rose); border-color: var(--rose); }
         <p class="hero-note" data-i18n="heroNote">Home visits in Berlin and online consultations worldwide, in English, Tamil and Sourashtra.</p>
       </div>
       <div class="hero-art">
-        <img src="logo.png" width="640" height="640" alt="The Lactation Way logo: Nurture, Bond, Trust">
+        <img src="logo.png?v=20261214" width="640" height="640" alt="The Lactation Way logo: Nurture, Bond, Trust">
       </div>
     </div>
   </section>
@@ -376,7 +380,7 @@ footer .legal a:hover { color: var(--rose); border-color: var(--rose); }
     <div class="wrap">
       <div class="guide-card">
         <a class="guide-cover" href="guides/first-7-days-of-breastfeeding.pdf" target="_blank" rel="noopener" aria-label="Open the free guide (PDF)">
-          <img src="images/guide-cover.jpg" width="560" height="792" alt="Cover of the free guide: Your first 7 days of breastfeeding" loading="lazy">
+          <img src="images/guide-cover.jpg?v=20261214" width="560" height="792" alt="Cover of the free guide: Your first 7 days of breastfeeding" loading="lazy">
         </a>
         <div class="guide-copy">
           <span class="label" data-i18n="resLabel">Free resources</span>
@@ -399,7 +403,7 @@ footer .legal a:hover { color: var(--rose); border-color: var(--rose); }
 
   <section id="about">
     <div class="wrap about">
-      <div class="portrait-wrap"><img class="portrait" src="neeraja.jpg" width="440" height="455" alt="Neeraja Kuttuva Yathish Kumar, breastfeeding counsellor" draggable="false"></div>
+      <div class="portrait-wrap"><img class="portrait" src="neeraja.jpg?v=20261214" width="440" height="455" alt="Neeraja Kuttuva Yathish Kumar, breastfeeding counsellor" draggable="false"></div>
       <div class="about-copy">
         <span class="label" data-i18n="aboutLabel">About</span>
         <h2 data-i18n="aboutTitle">Hi, I'm Neeraja. <em>I'm so glad you're here.</em></h2>
