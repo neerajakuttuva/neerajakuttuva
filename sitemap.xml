@@ -1,11 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://thelactationway.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thelactationway.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thelactationway.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thelactationway.com/"/>
+  </url>
+  <url>
+    <loc>https://thelactationway.com/de/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thelactationway.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thelactationway.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thelactationway.com/"/>
   </url>
   <url>
     <loc>https://thelactationway.com/guides/first-7-days-of-breastfeeding.pdf</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

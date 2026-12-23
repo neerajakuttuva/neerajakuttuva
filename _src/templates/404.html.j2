@@ -1,0 +1,13 @@
+{% include "_plain_head.html.j2" %}
+<body class="plain">
+{% include "_plain_top.html.j2" %}
+<main class="lost">
+  <div class="wrap">
+    <h1><span class="t-en" lang="en">This page isn’t here.</span><span class="t-de" lang="de">Diese Seite gibt es nicht.</span></h1>
+    <p class="lead"><span class="t-en" lang="en">The link may be old or mistyped. Everything you need is on the home page.</span><span class="t-de" lang="de">Der Link ist vielleicht alt oder vertippt. Alles Wichtige findest du auf der Startseite.</span></p>
+    <p class="acts"><a class="btn big t-en" lang="en" href="{{ home }}">Go to the home page</a><a class="btn big t-de" lang="de" href="{{ home_de }}">Zur Startseite</a><a class="btn big line" href="{{ r }}guides/first-7-days-of-breastfeeding.pdf"><span class="t-en" lang="en">Open the free guide</span><span class="t-de" lang="de">Leitfaden öffnen</span></a></p>
+  </div>
+</main>
+<script src="{{ r }}assets/site.js?v={{ v.js }}" defer></script>
+</body>
+</html>

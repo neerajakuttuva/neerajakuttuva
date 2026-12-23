@@ -1,0 +1,322 @@
+# Deutscher Text der Website. Hier ändern, dann ausführen: python3 _src/build.py
+# Alle Still- und Sicherheitshinweise stammen aus dem Leitfaden "Your first 7 days of breastfeeding".
+# Zeilen mit ERGÄNZT stehen nicht im Leitfaden.
+lang: de
+name: Deutsch
+path: "de/"
+og_locale: de_DE
+title: "Stillberatung in Berlin und online | The Lactation Way"
+description: "Stillberaterin in Berlin. Einfühlsame Hilfe beim Anlegen, bei Schmerzen und bei Sorgen um die Milchmenge. Hausbesuche in Berlin, online weltweit."
+share_title: "Hilfe holen ist völlig normal."
+share_text: "Stillberatung mit Neeraja. Hausbesuche in Berlin, Online-Beratung weltweit. Auf Englisch, Tamil und Sourashtra."
+
+ui:
+  skip: "Zum Inhalt springen"
+  tagline: "Stillberaterin"
+  menu: "Menü öffnen"
+  close: "Menü schließen"
+  nav_label: "Hauptmenü"
+  lang_label: "Sprache"
+  dim: "Seite für nächtliches Stillen abdunkeln"
+  dim_short: "Seite abdunkeln"
+  bright_short: "Seite aufhellen"
+  book: "Termin anfragen"
+  urgent: "Ärztliche Hilfe"
+  quick: "Schnellzugriff"
+  quick_call: "Notrufnummern"
+  quick_send: "Nachricht senden"
+nav:
+  - {to: "#services", text: "Stillhilfe"}
+  - {to: "#urgent", text: "Ärztliche Hilfe"}
+  - {to: "#first-week", text: "Erste Woche", menu_only: true}
+  - {to: "#about", text: "Über mich"}
+  - {to: "#resources", text: "Leitfaden"}
+  - {to: "#faq", text: "Fragen"}
+
+hero:
+  title: "Hilfe holen ist völlig normal."
+  intro: "Ich bin Neeraja, <a href=\"#certification\">ausgebildete Stillberaterin</a> und Mutter von zwei Kindern. Ich bereite dich in der Schwangerschaft aufs Stillen vor und helfe dir, wenn das Anlegen schwerfällt, das Stillen wehtut oder die Milch nicht zu reichen scheint."
+  where: "Bei dir zu Hause in Berlin oder online, auf Englisch, Tamil oder Sourashtra."
+  second: "Hilfe beim Stillen"
+  night: "Es ist {time} Uhr. Du bist nicht die Einzige, die wach ist."
+  night_button: "Seite abdunkeln"
+  face_alt: "Neeraja"
+
+help:
+  title: "Was ist gerade los?"
+  lead: "Tippe an, was passt. Dann siehst du, was du zuerst tun kannst."
+  ill: "Mein Baby wirkt krank oder wird kaum wach."      # ERGÄNZT
+  who_today: "Wen du heute anrufen kannst"
+  cta: "Dazu einen Termin anfragen"
+  other: "Du pumpst ab oder gibst auch die Flasche? Dabei unterstütze ich dich genauso gern."
+  other_link: "Schreib mir"
+  scope: "Diese Hinweise gelten für gesunde, reif geborene Babys. Kam dein Baby zu früh oder hat es eine Erkrankung, frag zuerst deine Hebamme oder die Kinderarztpraxis."
+  count:                           # Seiten 10 und 12. Die Zahlen kommen aus NAPPIES in build.py
+    title: "Zähl zuerst die nassen Windeln"
+    lead: "Mindestens so viele in 24 Stunden:"
+    day: "Tag"
+    from: "ab {n}"
+    wet: "Nass"
+  labels:
+    do: "Das kannst du zuerst probieren"
+    can: "Das kannst du tun"
+    help: "So kannst du helfen"
+    list: "Deine Checkliste"
+    cues: "So zeigt dein Baby Hunger"
+    common: "Gut zu wissen"
+    signs: "Daran erkennst du gutes Anlegen"
+    enough: "Daran erkennst du, dass dein Baby genug bekommt"
+    notlow: "Das allein heißt nicht, dass du zu wenig Milch hast"
+    ask: "Hol dir Unterstützung, wenn"
+    today: "Hol dir noch heute ärztliche Hilfe, wenn"
+    hear: "Sätze, die ihr guttun"
+  topics:
+    - id: pain
+      say: "Das Stillen tut weh."
+      blocks:
+        - {kind: do, steps: ["Löse den Sog sanft mit einem sauberen Finger und probiere es noch einmal.", "Halte dein Baby ganz nah, Bauch an Bauch, die Nase auf Höhe deiner Brustwarze.", "Warte, bis dein Baby den Mund weit aufmacht. Dann führ es zur Brust, mit dem Kinn zuerst."]}
+        - {kind: common, text: "Vorübergehend etwas empfindliche Brustwarzen sind häufig, leichte Nachwehen beim Stillen auch. Schmerzen musst du aber nicht aushalten."}
+        - {kind: ask, items: ["deine Brustwarzen stark oder anhaltend schmerzen", "deine Brustwarzen rissig sind oder bluten", "deine Brust schmerzhaft geschwollen ist"]}
+        - {kind: today, items: ["du Fieber oder Schüttelfrost hast und deine Brust schmerzt oder gerötet ist"]}
+    - id: latch
+      say: "Mein Baby dockt nicht an."
+      count: "Es sind weniger, oder dein Baby trinkt nicht richtig?"
+      blocks:
+        - {kind: do, steps: ["Halte dein Baby ganz nah, Bauch an Bauch.", "Bring seine Nase auf Höhe deiner Brustwarze.", "Warte, bis dein Baby den Mund weit aufmacht.", "Führ es zur Brust, mit dem Kinn zuerst."]}
+        - {kind: common, text: "Ist die Brust so voll, dass das Anlegen schwerfällt, streiche vorsichtig etwas Milch von Hand aus. Dann wird der Bereich um die Brustwarze weicher. Weint dein Baby zu sehr, um anzudocken, beruhige es erst mit Kuscheln oder Hautkontakt."}
+        - {kind: signs, items: ["Der Mund ist weit offen", "Das Kinn berührt die Brust", "Die Wangen sind beim Saugen rund", "Dein Baby saugt und schluckt im Rhythmus", "Das Stillen fühlt sich angenehm an"]}
+        - {kind: ask, items: ["dein Baby immer wieder Mühe beim Andocken hat"]}
+    - id: supply
+      say: "Ich habe Angst, dass meine Milch nicht reicht."
+      count: "Es sind weniger, dein Baby trinkt schlecht, hat zu viel abgenommen, oder deine Milch ist bis Tag 5 nicht spürbar mehr geworden?"
+      week_link: "Windeln der ersten Woche ansehen"
+      blocks:
+        - {kind: enough, items: ["Es saugt und schluckt im Rhythmus", "Nasse Windeln und Windeln mit Stuhl passen zum Alter", "Nach der ersten Gewichtsabnahme nimmt es zu"]}
+        - {kind: notlow, items: ["Deine Brüste sind weich", "Es läuft keine Milch aus", "Dein Baby will oft an die Brust", "Beim Abpumpen oder Ausstreichen kommt nur wenig Milch"]}
+        - {kind: common, text: "Du machst dir Sorgen, ob dein Baby genug trinkt? Warte nicht ab. Bitte deine Hebamme oder die Kinderarztpraxis, sich Trinken, Windeln und Gewicht zusammen anzusehen."}
+    - id: cluster
+      say: "Mein Baby will ständig an die Brust."
+      count: "Es sind weniger, dein Baby trinkt nicht richtig oder ist ungewöhnlich schläfrig?"
+      blocks:
+        - {kind: common, text: "Das ist oft Clusterfeeding: Dein Baby trinkt mehrmals kurz hintereinander, oft innerhalb weniger Stunden. In den ersten Tagen sind 8 bis 12 oder mehr Stillmahlzeiten in 24 Stunden zu erwarten. Häufiges Stillen allein heißt nicht, dass du zu wenig Milch hast."}
+        - {kind: can, items: ["Richte dich nach den Hungerzeichen deines Babys.", "Genieße den Hautkontakt.", "Iss gut, trink genug und nimm Hilfe an."]}
+    - id: pregnant
+      say: "Ich bin schwanger und möchte vorbereitet sein."
+      blocks:
+        - {kind: list, items: [{text: "Schau dir an, wie das Anlegen funktioniert", to: "#help-latch"}, "Sprich mit deiner Hebamme oder der Klinik über Hautkontakt nach der Geburt", "Informiere dich über das Ausstreichen von Hand", "Besprich mit deiner Familie, wie sie dich unterstützen kann", "Schreib dir auf, wen du bei Stillproblemen anrufen kannst"]}
+        - {kind: cues, rows: [["Früh", "Mund öffnen, suchend den Kopf drehen, sich beim Aufwachen regen"], ["Dann", "Hände zum Mund führen, sich strecken, sich mehr bewegen"], ["Spät", "weinen"]]}
+        - {kind: common, text: "Dein Körper bildet schon in der Schwangerschaft Kolostrum, die erste Milch. Wenn keines austritt, heißt das nicht, dass du nach der Geburt zu wenig Milch hast."}
+    - id: check
+      say: "Ich möchte nur wissen, ob ich es richtig mache."
+      count: "Es sind weniger, oder dein Baby trinkt nicht richtig?"
+      week_link: "Windeln der ersten Woche ansehen"
+      blocks:
+        - {kind: signs, items: ["Der Mund ist weit offen", "Das Kinn berührt die Brust", "Die Wangen sind beim Saugen rund", "Dein Baby saugt und schluckt im Rhythmus", "Das Stillen fühlt sich angenehm an"]}
+        - {kind: enough, items: ["Es saugt und schluckt im Rhythmus", "Nasse Windeln und Windeln mit Stuhl passen zum Alter", "Nach der ersten Gewichtsabnahme nimmt es zu"]}
+        - {kind: common, text: "Du musst nicht vom ersten Tag an alles wissen. Machst du dir Sorgen, ob dein Baby genug trinkt? Warte nicht ab und frag deine Hebamme oder die Kinderarztpraxis."}
+    - id: partner
+      say: "Meine Partnerin stillt. Wie kann ich helfen?"
+      count: "Es sind weniger, oder das Baby trinkt nicht richtig?"
+      count_call: "Ruft noch heute eure Hebamme oder die Kinderarztpraxis an."
+      cta: "Für sie schreiben"
+      blocks:
+        - {kind: help, items: ["Bring ihr Essen und Wasser", "Hilf im Haushalt", "Wechsle Windeln und tröste das Baby", "Sorg dafür, dass sie Ruhe hat und nicht zu viel Besuch kommt", "Mach ihr Mut und stell ihre Milchmenge nicht infrage", "Hilf ihr, fachliche Unterstützung zu finden, wenn sie welche braucht"]}
+        - {kind: hear, quotes: ["Lass dir Zeit.", "Ich bin für dich da.", "Wir schaffen das zusammen."]}
+
+week:
+  title: "Die erste Woche, Windel für Windel"
+  lead: "Tippe auf den Tag deines Babys. Dann siehst du, was in 24 Stunden zu erwarten ist."
+  day: "Tag"
+  days_label: "Tag auswählen"
+  wet: "nass"
+  dirty: "mit Stuhl"
+  wet_line: ["Mindestens 1 nasse Windel", "Mindestens {n} nasse Windeln"]
+  dirty_line: ["Mindestens 1 Windel mit Stuhl", "Mindestens {n} Windeln mit Stuhl"]
+  poo: {dark: "dunkel und klebrig", green: "grün oder braun", yellow: "gelb und breiig"}
+  less_title: "Weniger in 24 Stunden?"
+  less: "Ruf noch heute deine Hebamme oder die Kinderarztpraxis an."
+  less_now: "Kaum zu wecken, oder will gar nicht trinken?"
+  less_day1: "Kaum zu wecken, will gar nicht trinken, oder sind Haut oder Augen schon am ersten Tag gelb?"
+  less_now_link: "Hol sofort medizinische Hilfe"
+  stains: "Auch bei orangeroten Flecken in der Windel."
+  stains_black: "Auch bei orangeroten Flecken, wenn der Stuhl noch schwarz ist oder deine Milch nicht spürbar mehr geworden ist."
+  remember: "Denk daran"
+  days:
+    - title: "Die ersten 24 Stunden"
+      text: "Dein Baby gewöhnt sich an das Leben außerhalb des Bauches, und ihr lernt beide etwas Neues."
+      items: ["Genießt den Hautkontakt, sobald es für euch beide sicher ist.", "Leg dein Baby, wenn möglich, in der ersten Stunde an.", "Kolostrum, deine erste Milch, kommt von Natur aus in kleinen Mengen.", "Biete die Brust an, sobald dein Baby Hunger zeigt, und weck es sanft, wenn nötig."]
+      remember: "Manche Neugeborene sind schläfrig. Trinkt dein Baby nicht gut, sag sofort deiner Hebamme oder der Klinik Bescheid."
+    - title: "Warum will mein Baby schon wieder trinken?"
+      text: "Kaum bist du fertig, möchte dein Baby noch einmal. Das ist Clusterfeeding: Es trinkt mehrmals kurz hintereinander, oft innerhalb weniger Stunden."
+      items: ["Rechne mit 8 bis 12 oder mehr Stillmahlzeiten in 24 Stunden.", "Richte dich nach den Hungerzeichen deines Babys. Schläfrige Neugeborene musst du zum Trinken vielleicht wecken.", "Iss gut, trink genug und nimm Hilfe an."]
+      remember: "Häufiges Stillen allein heißt nicht, dass du zu wenig Milch hast. Trinkt dein Baby aber nicht richtig oder ist es ungewöhnlich schläfrig, lass es noch heute untersuchen."
+    - title: "Die frühen Zeichen erkennen"
+      text: "Dein Baby zeigt dir, dass es Hunger hat, bevor es weint."
+      items: ["Früh: Es öffnet den Mund, dreht suchend den Kopf oder regt sich beim Aufwachen.", "Dann: Es führt die Hände zum Mund, streckt sich und bewegt sich mehr.", "Spät: Es weint. Weint dein Baby zu sehr, um anzudocken, beruhige es erst mit Kuscheln oder Hautkontakt."]
+      remember: "Wenn dein Baby oft und gut trinkt, kommt deine Milchbildung in Gang."
+    - title: "Deine Milch wird mehr"
+      text: "Zwischen Tag 2 und 5 bemerken viele Mütter, dass die Milchmenge zunimmt."
+      items: ["Deine Brüste können sich voller oder schwerer anfühlen.", "Du hörst dein Baby deutlicher schlucken.", "Es gibt mehr nasse Windeln."]
+      remember: "Wie voll sich die Brust anfühlt, sagt allein nichts über die Milchmenge aus. Wirkt es so, als bekäme dein Baby nicht genug, warte nicht bis Tag 5, sondern hol dir vorher Hilfe."
+    - title: "Ist deine Milch mehr geworden?"
+      text: "Wenn deine Milch bis jetzt nicht spürbar mehr geworden ist, ruf noch heute deine Hebamme oder die Kinderarztpraxis an."
+      items: ["Achte auf rhythmisches Saugen und Schlucken.", "Fällt das Anlegen schwer, weil die Brust so voll ist, streiche vorher vorsichtig etwas Milch von Hand aus.", "Das Stillen sollte sich angenehm anfühlen."]
+      remember: "Ab heute sind mindestens 6 nasse Windeln in 24 Stunden zu erwarten."
+    - title: "Trinken, Windeln und Gewicht zusammen"
+      text: "Zusammen zeigen sie am besten, ob dein Baby genug bekommt. Schon ein Warnzeichen reicht, um anzurufen."
+      items: ["Weiche Brüste heißen für sich allein nicht, dass du zu wenig Milch hast. Das gilt auch, wenn keine Milch ausläuft.", "Viele Babys trinken weiterhin oft oder mehrmals kurz hintereinander.", "Ruh dich aus und lass dir helfen."]
+      remember: "Bei anhaltenden Schmerzen oder Problemen beim Anlegen hol dir fachliche Hilfe."
+    - title: "Die erste Woche ist geschafft"
+      text: "Deine Milch verändert sich in den ersten zwei Wochen nach und nach weiter."
+      items: ["Rechne weiter mit mindestens 6 nassen Windeln und 2 mit Stuhl am Tag.", "Nimmt dein Baby nach der ersten Gewichtsabnahme zu, ist das ein gutes Zeichen.", "Du hast Fieber oder Schüttelfrost, und deine Brust schmerzt oder ist gerötet? Hol dir noch heute ärztliche Hilfe."]
+      remember: "Du musst das nicht perfekt machen. Wenn dich etwas beunruhigt, frag nach."
+  source: "Die Windeln verraten viel darüber, wie viel Milch dein Baby bekommt. Die Zahlen stammen aus meinem kostenlosen Leitfaden und gelten für gesunde, reif geborene Babys. Auch der <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/\" rel=\"noopener\" target=\"_blank\" hreflang=\"en\">britische Gesundheitsdienst NHS</a> nennt ab Tag 5 mindestens 6 nasse Windeln am Tag."
+  table: "Zahlen als Tabelle anzeigen"
+  th: ["Tag", "Nass", "Mit Stuhl", "Farbe"]
+
+urgent:
+  title: "Ärztliche Hilfe"
+  lead: "Warte nicht auf eine Antwort von mir. Unsicher? Nimm die dringendere Stufe."      # ERGÄNZT
+  call:
+    title: "Ruf sofort die 112, wenn dein Baby"
+    items: ["nicht reagiert oder nicht aufwacht", "blaue Lippen hat", "Atemprobleme hat"]      # im Leitfaden: "unresponsive"
+    button: "112 anrufen"
+    note: "Außerhalb der EU gilt der örtliche Notruf."      # ERGÄNZT
+  go:                              # im Leitfaden: "Immediate medical help". Ort und Fahrhinweis sind ERGÄNZT (Fahrhinweis: NHS)
+    title: "Sofort in die Kinder-Notaufnahme, wenn dein Baby"
+    items: ["kaum zu wecken ist oder gar nicht trinken will", "Fieber hat (38 °C oder mehr) oder eine Temperatur unter 36 °C", "in den ersten 24 Stunden nach der Geburt Gelbsucht bekommt (gelbe Haut oder Augen)"]
+    note: "Lass dich fahren. Du bist allein oder unsicher?"
+  today:
+    title: "Ruf noch heute in der Arztpraxis oder bei deiner Hebamme an"
+    when: "Ruf heute an, wenn"
+    items: [{text: "es weniger nasse Windeln oder Windeln mit Stuhl gibt als erwartet", to: "#first-week"}, "nach Tag 2 orangerote Flecken in der Windel sind oder der Stuhl an Tag 5 noch schwarz ist", "dein Baby Gelbsucht hat, schlecht trinkt oder ungewöhnlich schläfrig ist", "dein Baby zu viel abgenommen hat", "deine Milch bis Tag 5 nicht spürbar mehr geworden ist", "du Fieber oder Schüttelfrost hast und deine Brust schmerzt oder gerötet ist"]
+    closed: "Praxis geschlossen?"
+    button: "116117 anrufen"
+    note: "Ärztlicher Bereitschaftsdienst. Kostenlos, Tag und Nacht."      # ERGÄNZT
+  # ERGÄNZT, von der NHS-Seite
+  jaundice: "Auf brauner oder schwarzer Haut ist Gelbsucht schwerer zu erkennen. Schau bei gutem Licht nach, ob das Weiße der Augen, die Stelle unter der Zunge oder die Innenseite der Wangen gelblich ist (<a href=\"https://www.nhs.uk/conditions/jaundice-newborn/\" rel=\"noopener\" target=\"_blank\" hreflang=\"en\">NHS</a>)."
+
+about:
+  title: "Hallo, ich bin Neeraja. Schön, dass du hier bist."
+  letter:
+    - "Ich habe zwei Kinder. Als ich Mutter wurde, wollte ich wirklich verstehen, wie Stillen funktioniert. Heute begleite ich andere Mütter dabei."
+    - "Stillen ist natürlich, aber das heißt nicht, dass es immer von selbst klappt. Bist du müde, hast du Schmerzen oder bist du unsicher, ob dein Baby genug bekommt? Damit musst du nicht allein bleiben."
+    - "Ich habe Informatik studiert und gehe Probleme gern Schritt für Schritt an. Wir können Englisch, Tamil oder Sourashtra sprechen. Etwas Deutsch spreche ich auch."
+    - "Du musst das nicht perfekt machen."
+  bye: "Alles Liebe,"
+  sign: "Neeraja"
+  photo_alt: "Porträt von Neeraja Kuttuva Yathish Kumar"
+  cert_title: "Certified Advanced Lactation Enabler (CALE)"
+  cert_text: "Die höchste Stufe der dreistufigen Weiterbildung in Stillberatung von Breastfeeding Support for Indian Mothers (BSIM): Elementary, Intermediate und Advanced. Entwickelt hat sie eine Still- und Laktationsberaterin IBCLC."
+  limits: "Ich informiere und leite an. Ich stelle keine Diagnosen, behandle nicht und verschreibe keine Medikamente. Deine Hebamme oder Ärztin ersetze ich nicht."
+
+book:
+  title: "Termin anfragen"
+  lead: "Schreiben kostet nichts. Ich antworte dir mit freien Terminen und dem Preis, dann entscheidest du."
+  lang_note: "Die Beratung ist auf Englisch, Tamil oder Sourashtra. Schreiben kannst du mir auf Deutsch."
+  warn: "Dein Baby ist kaum zu wecken, hat Fieber, trinkt nicht richtig oder hat zu wenige nasse Windeln?"      # ERGÄNZT
+  warn_link: "Hol dir erst ärztliche Hilfe"
+  preview: "Deine fertige Nachricht"
+  paste: "Der Instagram-Knopf kopiert diesen Text. Halte im Chat das Textfeld gedrückt und tippe auf \"Einfügen\"."
+  paste_ig: "Du bist gerade in Instagram. Der Knopf kopiert diesen Text und öffnet unseren Chat. Klappt das nicht, schließ diese Seite, tippe in meinem Profil auf \"Nachricht\" und füge den Text dort ein."
+  add: "Antippen fügt einen Satz hinzu"
+  more: "Alter, Ort oder Sprache ergänzen"
+  q_topic: "Was ist los?"
+  q_age: "Wie alt ist dein Baby?"
+  q_place: "Wo sollen wir uns treffen?"
+  q_lang: "In welcher Sprache?"
+  topics: {pain: "Schmerzen", latch: "Anlegen", supply: "Milchmenge", cluster: "Ständiges Stillen", pump: "Abpumpen oder Flasche", check: "Läuft alles gut?", pregnant: "Ich bin schwanger", partner: "Für meine Partnerin"}
+  ages: {w1: "Erste Woche", w2: "Zweite Woche", w6: "2 bis 6 Wochen", m6: "6 Wochen bis 6 Monate", older: "Älter"}
+  places: {home: "Zu Hause in Berlin", online: "Online"}
+  langs: {en: "Englisch", ta: "Tamil", sz: "Sourashtra"}
+  send_ig: "Kopieren und zu Instagram"
+  send_mail: "Per E-Mail senden"
+  mail_short: "E-Mail"
+  copied: "Kopiert. Halte im Chat mit mir das Textfeld gedrückt und tippe auf \"Einfügen\"."
+  added: "Hinzugefügt: {text}"
+  removed: "Entfernt: {text}"
+  empty: "Deine Nachricht ist leer. Schreib etwas oder tippe etwas an."
+  copy_failed: "Kopieren hat hier nicht geklappt. Der Text ist markiert: Tippe auf \"Kopieren\" und öffne dann Instagram."
+  mail_hint: "Falls sich kein E-Mail-Programm öffnet, kopiere die Nachricht und schreib an {email}."
+  mail_copied: "Deine Nachricht ist auch kopiert. Falls sich kein E-Mail-Programm öffnet, schreib an {email} und füge sie ein."
+  stuck: "Es öffnet sich nichts? Du findest mich auf Instagram als {handle}, oder schreib an {email}."
+  copy_only: "Nachricht kopieren"
+  privacy: "Nichts verlässt diese Seite, bis du die Nachricht selbst abschickst. Ausführliches zu deiner Gesundheit besprechen wir lieber persönlich."
+  message:
+    subject: "Terminanfrage"
+    hello: "Hallo Neeraja, ich möchte gern einen Termin anfragen."
+    ask: "Wann hättest du Zeit?"
+    me:
+      pain: "Das Stillen tut mir weh."
+      latch: "Mein Baby dockt nicht gut an."
+      supply: "Ich mache mir Sorgen, dass meine Milch nicht reicht."
+      cluster: "Mein Baby will ständig an die Brust."
+      pump: "Ich hätte gern Hilfe beim Abpumpen oder mit der Flasche."
+      check: "Ich möchte wissen, ob das Stillen gut läuft."
+      pregnant: "Ich bin schwanger und möchte mich aufs Stillen vorbereiten."
+      w1: "Mein Baby ist noch keine Woche alt."
+      w2: "Mein Baby ist 1 bis 2 Wochen alt."
+      w6: "Mein Baby ist 2 bis 6 Wochen alt."
+      m6: "Mein Baby ist zwischen 6 Wochen und 6 Monaten alt."
+      older: "Mein Baby ist älter als 6 Monate."
+      home: "Ein Hausbesuch in Berlin wäre schön."
+      online: "Online passt mir gut."
+      en: "Englisch ist für mich in Ordnung."
+      ta: "Ich würde gern Tamil sprechen."
+      sz: "Ich würde gern Sourashtra sprechen."
+    partner:
+      partner: "Ich schreibe für meine Partnerin."
+      pain: "Das Stillen tut ihr weh."
+      latch: "Unser Baby dockt nicht gut an."
+      supply: "Sie macht sich Sorgen, dass ihre Milch nicht reicht."
+      cluster: "Unser Baby will ständig an die Brust."
+      pump: "Sie hätte gern Hilfe beim Abpumpen oder mit der Flasche."
+      check: "Wir möchten wissen, ob das Stillen gut läuft."
+      pregnant: "Sie ist schwanger, und wir möchten uns aufs Stillen vorbereiten."
+      w1: "Unser Baby ist noch keine Woche alt."
+      w2: "Unser Baby ist 1 bis 2 Wochen alt."
+      w6: "Unser Baby ist 2 bis 6 Wochen alt."
+      m6: "Unser Baby ist zwischen 6 Wochen und 6 Monaten alt."
+      older: "Unser Baby ist älter als 6 Monate."
+      home: "Ein Hausbesuch in Berlin wäre schön."
+      online: "Online passt uns gut."
+      en: "Englisch ist für uns in Ordnung."
+      ta: "Wir würden gern Tamil sprechen."
+      sz: "Wir würden gern Sourashtra sprechen."
+  next_title: "So geht es weiter"
+  next:
+    - {title: "Ich antworte", text: "Mit freien Terminen, den nächsten Schritten und dem Preis, bevor du etwas buchst."}
+    - {title: "Ein paar Fragen", text: "Zur Geburt, zum bisherigen Stillen und zu deinen Zielen, damit ich weiß, was du schon probiert hast."}
+    - {title: "Wir treffen uns", text: "Bei dir zu Hause in und um Berlin oder per Videocall von überall. Du stillst wie gewohnt, ich schaue zu und beantworte deine Fragen. Dann überlegen wir, was du als Nächstes probierst."}
+    - {title: "Ich melde mich", text: "Ein paar Tage später. Wir schauen, was klappt, und passen den Plan an."}
+
+resources:
+  title: "Kostenloser Leitfaden"
+  item_title: "Deine ersten 7 Stilltage"
+  text: "Was dich erwartet, was du tun kannst und wann du Hilfe holen solltest, Tag für Tag. Mit Quellen aus Großbritannien und den USA (NHS, NICE, CDC)."
+  button: "Leitfaden öffnen"
+  meta: "PDF, 15 Seiten, auf Englisch"
+  in_app: "Zum Speichern, oder falls er leer bleibt, öffne diese Seite über das Menü oben in deinem normalen Browser."
+  share: "Leitfaden teilen"
+  shared: "Link kopiert."
+  cover_alt: "Titelseite des Leitfadens: Your first 7 days of breastfeeding"
+  page_alts: ["Seite zu Tag 2 und 3 über Clusterfeeding", "Seite mit der Windeltabelle"]
+
+faq:
+  title: "Fragen zum Termin"
+  items:
+    - {q: "Wann sollte ich einen Termin anfragen?", a: "Schon in der Schwangerschaft oder jederzeit nach der Geburt. Wenn du dich früh meldest, können wir Stillprobleme angehen, bevor sie größer werden."}
+    - {q: "Was kostet eine Beratung?", a: "Das hängt von der Art der Beratung ab und davon, ob ich zu dir komme oder wir uns online treffen. Schreib mir, dann nenne ich dir meine aktuellen Preise, bevor du buchst."}
+    - {q: "Wie lange dauert eine Beratung?", a: "Das erste Treffen dauert meist 60 bis 90 Minuten, damit wir eine ganze Stillmahlzeit zusammen anschauen können. Folgetermine sind kürzer."}
+    - {q: "Wie funktioniert die Online-Beratung?", a: "Wir treffen uns per Videocall zu einer Zeit, die dir passt. Du stillst dein Baby wie gewohnt, und wir besprechen das Anlegen, die Stillposition und alle deine Fragen. Du kannst von überall auf der Welt dabei sein."}
+
+footer:
+  line: "Tag für Tag, Schritt für Schritt."
+  disclaimer: "Die Informationen auf dieser Seite sind allgemein und ersetzen keine medizinische Beratung, Diagnose oder Behandlung."
+  channel: "WhatsApp-Kanal: Tipps und Neuigkeiten"
+  instagram: "Instagram"
+  email: "E-Mail"
+  imprint: "Impressum"
+  privacy: "Datenschutz"
+  copyright: "© 2026 The Lactation Way"
+  logo_alt: "Logo von The Lactation Way: Nurture, Bond, Trust"

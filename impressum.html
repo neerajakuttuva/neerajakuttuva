@@ -1,95 +1,66 @@
 <!doctype html>
-<html lang="de" data-lang="de">
+<html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Impressum · The Lactation Way</title>
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39; &#39;sha256-GRMs2lhuyVJNhGBUNIXaMKrjv0XsuUpJ7zYZaM2QCcA=&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; font-src &#39;self&#39;; connect-src &#39;self&#39;; manifest-src &#39;self&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+<title>Impressum | The Lactation Way</title>
 <meta name="robots" content="noindex">
-<link rel="icon" type="image/png" href="favicon.png">
-<style>
-@font-face { font-family: "Cormorant"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/cormorant-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Cormorant"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/cormorant-latin-400-italic.woff2") format("woff2"); }
-@font-face { font-family: "Cormorant"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/cormorant-latin-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "Cormorant"; font-style: italic; font-weight: 500; font-display: swap; src: url("fonts/cormorant-latin-500-italic.woff2") format("woff2"); }
-@font-face { font-family: "Manrope"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/manrope-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Manrope"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/manrope-latin-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "Manrope"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/manrope-latin-600-normal.woff2") format("woff2"); }
-:root { --bg: #fffcfb; --soft: #f8f0ed; --ink: #1e1a1c; --muted: #6d6467; --line: #ece2df; --rose: #9a4f45;
-  --display: "Cormorant", Georgia, "Times New Roman", serif; --body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif; color-scheme: light; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #141113; --soft: #1d181a; --ink: #f2ecea; --muted: #a99fa2; --line: #2e2729; --rose: #e3a89a; color-scheme: dark; } }
-:root[data-theme="dark"] { --bg: #141113; --soft: #1d181a; --ink: #f2ecea; --muted: #a99fa2; --line: #2e2729; --rose: #e3a89a; color-scheme: dark; }
-* { box-sizing: border-box; }
-html { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 400 16px/1.75 var(--body); -webkit-font-smoothing: antialiased; }
-.wrap { max-width: 760px; margin: 0 auto; padding-left: max(24px, env(safe-area-inset-left, 0px)); padding-right: max(24px, env(safe-area-inset-right, 0px)); }
-header { border-bottom: 1px solid var(--line); }
-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; }
-.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-family: var(--display); font-size: 1.35rem; font-weight: 500; white-space: nowrap; }
-.back { white-space: nowrap; }
-.brand img { width: 38px; height: 38px; border-radius: 50%; }
-.brand em { color: var(--rose); }
-.back { color: var(--muted); font-size: .88rem; text-decoration: none; }
-.back:hover { color: var(--rose); }
-main { padding-block: clamp(48px, 8vw, 96px); }
-h1 { font-family: var(--display); font-weight: 500; font-size: clamp(2.6rem, 6vw, 3.6rem); line-height: 1.05; margin: 0 0 12px; }
-.sub { color: var(--muted); margin: 0 0 40px; }
-h2 { font-family: var(--display); font-weight: 500; font-size: 1.6rem; line-height: 1.2; margin: 44px 0 10px; }
-p, li { color: var(--muted); }
-p { margin: 0 0 14px; }
-ul { margin: 0 0 14px; padding-left: 20px; }
-strong { color: var(--ink); font-weight: 600; }
-a { color: var(--ink); text-decoration-color: var(--rose); text-underline-offset: 3px; overflow-wrap: anywhere; }
-.box { background: var(--soft); border-radius: 18px; padding: 24px 26px; margin-bottom: 14px; }
-.box p:last-child { margin-bottom: 0; }
-footer { border-top: 1px solid var(--line); padding-block: 32px; font-size: .82rem; color: var(--muted); }
-footer .wrap { display: flex; gap: 20px; flex-wrap: wrap; justify-content: space-between; }
-footer a { color: var(--muted); }
-.hdr-right { display: inline-flex; align-items: center; gap: 16px; }
-.lang { display: inline-flex; padding: 3px; border: 1px solid var(--line); border-radius: 999px; gap: 2px; }
-.lang button { appearance: none; border: 0; background: transparent; color: var(--muted); font: 600 .7rem/1 var(--body); letter-spacing: .12em; padding: 8px 10px; border-radius: 999px; cursor: pointer; }
-.lang button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
-html[data-lang="de"] .l-en, html[data-lang="en"] .l-de { display: none !important; }
-.note-en { font-size: .88rem; border-left: 1px solid var(--rose); padding-left: 14px; margin-bottom: 32px; }
-@media (max-width: 420px) { .brand span { display: none; } }
-:focus-visible { outline: 2px solid var(--rose); outline-offset: 3px; border-radius: 4px; }
-</style>
-</head>
-<body>
-<header><div class="wrap"><a class="brand" href="./"><img src="logo-small.png" width="38" height="38" alt=""><span>The <em>Lactation</em> Way</span></a><span class="hdr-right"><a class="back" href="./"><span class="l-de">← Startseite</span><span class="l-en">← Home</span></a><span class="lang" role="group" aria-label="Sprache / Language"><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="de" aria-pressed="true">DE</button></span></span></div></header>
-<main><div class="wrap">
-<div class="l-de" lang="de" data-title-de="Impressum · The Lactation Way"><h1>Impressum</h1>
-<p class="sub">Legal notice under German law (§ 5 DDG).</p>
-<h2>Angaben gemäß § 5 DDG</h2>
-<div class="box"><p><strong>Neeraja Kuttuva Yathish Kumar</strong><br>The Lactation Way, Stillberatung<br>Ringbahnstraße 6<br>10711 Berlin<br>Deutschland</p></div>
+<script>(function(d,e,t,l){e.className='js';setTimeout(function(){if(!/ready/.test(e.className))e.className=''},6000);try{t=localStorage.getItem('tlw-theme');l=localStorage.getItem('tlw-lang')}catch(x){}if(t)e.setAttribute('data-theme',t);var h=location.hash.slice(1);l=h==='de'||h==='en'?h:l||(/^de\b/i.test(navigator.language||'')?'de':'en');if(l!=='de')l='en';e.setAttribute('data-show',l);e.lang=l;})(document,document.documentElement)</script>
+<meta name="theme-color" content="#d7eb91">
+<link rel="icon" href="assets/img/favicon.svg?v=80a7fea2" type="image/svg+xml">
+<link rel="icon" href="favicon.png?v=80a7fea2" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=80a7fea2">
+<link rel="stylesheet" href="assets/site.css?v=87c9c7d3">
+</head><body class="plain">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 330 376" aria-hidden="true"><path fill-rule="evenodd" d="M183.4 364.4C182.4 364 181.5 362.8 177.7 357.1C175.4 353.7 175.2 353.5 172.7 352.7C169.2 351.7 167 350.8 163.7 349.4C161.9 348.6 159.3 347.5 157.8 346.9C153 344.8 142.6 339.4 133 333.9C126.6 330.2 121.8 327.7 111.6 322.5C102.3 317.8 98.1 315.6 94.1 313.4C87.9 310 87.5 310.2 91.5 314.7C96.9 320.7 101.8 325.1 109.8 331.3C115.3 335.6 116.3 336.6 116.3 338.2C116.3 343.8 106.8 338.5 91.6 324.6C85.3 318.7 76.2 307.5 72.9 301.5C71.7 299.4 71.3 299 68.6 296.6C61.2 290.4 54.5 283.5 50 277.4C48.9 275.9 47.3 273.8 46.6 272.9C36.8 259.8 30.6 241.8 30.6 226.7C30.6 205.7 40.1 187.7 56.6 177.2C57.8 176.4 59.2 175.5 59.8 175.1C61.2 174.2 61.5 173.9 63.1 170.2C70.1 154.6 82.1 141.9 100.1 131C102.6 129.5 102.5 129.8 103.3 125.4C108.2 101.4 126.1 85.3 150.6 83.1C154.1 82.8 163.7 82.9 167.8 83.2C169.5 83.4 172.2 83.5 173.7 83.6C175.2 83.6 177.4 83.8 178.7 83.8C202 85.5 219.8 81.6 232.4 72.2C240.2 66.3 243.5 60.2 241.5 55.2C236.4 42.4 226.5 30.4 215.9 24.4C215.2 24 213.6 23 212.4 22.3C208.6 20 206.7 19.3 201.8 17.8C200.8 17.6 199.2 17.1 198.3 16.8C190.7 14.6 176.1 14.7 167.4 17.1C156.7 20 147.7 24.2 140.2 29.7C133.5 34.7 128.2 39.5 124.3 44C123.4 45.1 122 46.7 121.2 47.7C118.8 50.4 116.5 53.5 112.6 59.3C108.9 64.9 108.6 65.3 105 71.2C103.8 73.2 102.4 75.6 101.7 76.6C101.1 77.6 100.3 78.9 99.9 79.5C99.6 80.1 98.6 81.7 97.7 83.1C96.8 84.5 95.3 86.8 94.3 88.2C90.5 94.3 86.4 100.2 84.7 102.2C84 103.1 82.6 104.8 81.7 105.8C80.9 106.9 79.3 108.8 78.1 110C77 111.2 75.2 113.2 74.1 114.3C71.7 117 67.5 121.1 64.8 123.4C63.7 124.4 62.1 125.8 61.4 126.4C59.7 127.9 55.8 131.2 53.4 133C51 134.9 42.3 142.4 39.8 144.7C8.6 173.8 3.3 214.5 26 250.7C28.4 254.7 28.7 256.5 26.8 257.3C24.9 258 23.6 257.2 20.6 253.2C12.9 243.1 6.3 226.7 5.1 214.7C5 214.2 4.9 212.6 4.7 211.2C4 204.7 4.7 194.3 6.2 187.9C8.8 176.7 10.5 172.1 15.4 163.2C20.8 153.6 29.2 143.3 38.2 135.3C39.3 134.4 40.8 133 41.6 132.4C42.3 131.7 44 130.3 45.2 129.2C46.5 128.2 48.1 126.9 48.8 126.3C49.4 125.8 50.8 124.6 51.9 123.7C53 122.8 54.7 121.4 55.6 120.6C56.5 119.8 57.9 118.5 58.8 117.8C68.3 109.3 75.8 100.6 84.4 88C86.6 84.8 91.6 76.9 93.8 73.2C94 72.7 95.1 70.9 96.1 69.2C97.1 67.6 98.3 65.6 98.8 64.9C101.8 60 108 50.7 110.3 47.6C123.9 30 136.5 19.8 154.2 12.5C163.9 8.4 178 6.3 189.2 7.2C195.5 7.8 199.1 8.5 205.3 10.5C223.1 16.2 241.4 33.4 247.4 50.2C248.5 53.2 248.7 53.4 250.7 55.4C283 85.3 275.5 123.2 234.2 138.5C230.6 139.8 230.5 139.9 230.1 140.3C229.7 140.9 229.5 143.6 229.5 148.8C229.5 158.6 226 161.7 217.4 159.6C215.1 159 215 159 214.2 160.6C212.7 163.3 211.7 164.3 209.4 165C208.1 165.4 207.6 165.8 207.2 166.6C206.1 169.2 203.6 170.7 200.1 170.7C198.5 170.7 198.4 170.7 197 172.6C189.2 183.1 180.2 182.9 168.2 172C165.5 169.6 163.6 177.7 165.2 184.6C165.7 186.7 165.9 186.9 168.2 187.1C184.2 188 195.1 194.6 207.7 210.9C210.4 214.4 214.2 219.6 216.2 222.4C225.8 236.1 225.7 236 228.3 228.2C236.4 203.5 265.5 192.8 292 204.8C306 211.1 316.9 224.5 318.5 237.3C318.6 238.1 318.8 239 318.8 239.5C319.2 241.1 319.2 245.1 318.9 247.6C318.6 250.8 318.6 251 319.3 252.8C320.3 255.3 321.9 261.9 322.5 266.2C322.6 266.9 322.8 268.2 323 269.1C326.3 285.9 319.9 300 304.8 309.1C300.3 311.8 291.9 315.7 287.2 317.3C279 320.1 271.6 323.4 265.8 326.8C263.8 328.1 260.8 329.7 258.8 330.8C257.9 331.3 256.3 332.2 255.4 332.9C254.4 333.5 252.7 334.6 251.6 335.2C248.4 336.9 243.2 340 239.8 341.9C237.8 343.2 232.3 345.9 229.5 347.1C228.4 347.5 226.6 348.3 225.4 348.8C220.4 351.1 211.2 353.9 206.8 354.6C205.8 354.7 204.8 354.9 204.4 355C201.1 355.7 195 356 188.8 355.6C184.2 355.4 184.3 355.3 185.8 358.7C187.7 363.1 186.5 365.9 183.4 364.4ZM202.7 348.8C206.6 348.3 212.4 347.1 216.1 345.9C223.7 343.4 225.2 342.8 234.1 338.3C239.9 335.4 241.3 334.7 244.5 332.5C246.6 331.2 249.2 329.5 250.3 328.8C251.5 328.1 253.6 326.7 255.1 325.6C257.6 323.8 259.4 322.6 263.2 320.2C264 319.7 265.5 318.8 266.5 318.1C270.2 315.7 275.9 313.1 283.3 310.3C287.4 308.8 287.9 308.6 291.7 307C305.8 300.8 313.1 293.2 315.5 282.2C316 280.3 315.8 275.2 315.2 271.6C314.9 269.8 314.6 267.7 314.5 266.9C314.1 263.7 313.5 264.1 311.7 268.9C309.8 273.7 307.1 276.9 302.8 279.4C299.4 281.3 290.3 284.3 282.9 285.8C268.4 288.9 261.5 291.9 252.2 299.2C251.1 300.1 249.4 301.3 248.7 301.9C247.9 302.4 246.4 303.5 245.4 304.3C241.5 307.4 238 309.8 234 312.1C233.4 312.4 232.5 312.9 232 313.3C227.5 315.8 219.7 318.6 214.1 319.6C207.7 320.7 204.7 321 197.6 321.2C189.2 321.4 185.1 321.8 177.8 323.3C175.5 323.8 170.9 325.6 167.7 327.1C165.8 328.1 165.7 327.9 170.9 335.1C173 338 175.7 341.9 177 343.7C178.3 345.8 179.4 347.2 179.7 347.3C180.5 347.7 184.6 348.5 187.2 348.7C188.6 348.9 189.9 349 190.1 349.1C191.1 349.3 200.5 349 202.7 348.8ZM166.5 342.2C166.5 341.8 166 341.1 164 338.5C161.6 335.4 159.5 332.7 157.6 330C156.8 328.8 155.4 326.9 154.6 325.9C153.8 324.9 152.2 322.6 150.9 320.8C149.6 318.9 147.4 315.8 146 313.7C140.5 306 134.2 296.4 131 291C130 289.4 128.7 287.3 128 286.2C126.2 283.3 122.4 277 120.9 274.3C120.4 273.4 119.5 271.9 119 271C116 265.7 114.7 263.4 112.7 259.3C111.4 256.8 109.9 253.8 109.4 252.7C108.9 251.5 107.7 249.2 106.8 247.4C102.8 239.7 102.2 236.5 104.4 235.6C106.8 234.6 107.7 235.6 112.3 244.3C115.1 249.8 115.7 251 117.6 254.1C118.4 255.4 119.4 256.9 119.7 257.4C120 258 120.8 259.3 121.4 260.4C122.1 261.6 123.3 263.6 124.1 265C124.9 266.4 126.1 268.4 126.7 269.4C127.4 270.4 128.5 272.3 129.3 273.7C130.8 276.1 133.2 279.8 137.1 285.7C138.2 287.4 140 290.2 141.2 291.9C143.4 295.5 148.8 303.3 150.5 305.6C151.1 306.4 152.4 308.3 153.3 309.7C156.4 314.6 159.8 319.2 161.1 320.6C161.8 321.4 162.1 321.3 164.7 320.1C169.1 318.1 174 316.4 177 315.8C180.4 315 180.4 315 178.2 312.6C172.9 306.9 170.2 296.4 172 288.2C172.2 287.3 172.4 285.8 172.5 284.8C173.2 277 179.9 269.4 186.6 268.8C187.6 268.8 189 268.6 189.7 268.4C191.2 268.1 192.4 268.2 194.1 268.8C194.7 269 195.9 269.4 196.7 269.6C198.7 270.1 199.4 270.6 201.4 272.5C202.3 273.5 203.2 274.3 203.4 274.4C204.1 274.9 205.3 276.6 205.9 278.2C206.8 280.3 206.5 280.4 211.2 277.7C211.9 277.3 213.6 276.4 215 275.7C216.4 275.1 217.7 274.4 217.9 274.3C218.4 274 218.2 273.4 217.3 272.4C214.7 269.4 213.5 265.9 214 262.4C214.1 261.1 214.1 260.8 213.8 259.5C213.5 257.9 213.4 256.9 213.7 255.4C214 254 213.8 253.7 212.3 252.1C209.5 249.2 203.4 244.9 196.2 241C189.7 237.3 181.6 228.7 182.1 225.8C182.6 222.6 185.6 222.9 189.5 226.5C193.5 230.3 196.9 232.5 207 238.4C208.8 239.4 212 241.6 213.3 242.6C214.4 243.5 214.7 243.3 215.2 241.8C215.7 240.3 215.9 240 216.7 238.9C217.7 237.6 217.7 237.6 215.2 234.3C214.2 233.1 212.8 231.3 212.1 230.2C208.7 225.6 200.8 215.2 197.7 211.4C192.7 205.3 184.8 199.2 179.3 197.2C175.1 195.6 172.9 195.3 165 195.2C157.3 195 154.1 194.6 150.8 193.6C147 192.4 147.4 193.7 152.9 200.5C160.7 210.1 161.4 218.6 154.6 221.8C148.7 224.5 131.3 215.7 120.6 204.6C109.7 193.4 106.8 188.2 110.3 186.7C112 186 113.1 186.7 116.8 191C131.6 207.9 153.7 221.2 151.8 212.1C151.4 209.8 150.3 208.2 146.3 203.5C139.2 195.3 136.9 189.6 136.9 180.2C136.9 166.9 143.1 153.2 150.5 150.2C155.5 148.2 159.1 150.2 166.9 159.3C179.5 173.9 185.3 175.8 191.2 167.5C193.7 164 195.6 162.7 198.2 162.7C199.2 162.7 199.6 162.2 199.7 160.9C200 157.8 202.1 156.4 205.8 156.9C207.1 157.1 207.1 157.1 208.2 154.9C210.4 150.4 213.3 149.4 218.2 151.6C221.5 153 221.7 152.8 221.7 148.5C221.7 132.9 223.5 127.4 231.4 119.6C239.5 111.5 245 101.4 245.6 93.1C245.8 90.9 245.4 91 243.5 93.6C242 95.8 238.7 99.5 236.9 101.1C233.1 104.4 225.8 108.9 221.5 110.6C218 111.9 211.2 114 209.1 114.4C208.3 114.6 206.9 114.8 206.1 115C205.3 115.2 204.1 115.4 203.5 115.4C202.9 115.5 201.6 115.7 200.6 115.9C196.4 116.6 186.7 117.2 175.7 117.5C160.6 117.9 161.4 117.3 152.8 133.6C142.3 153.3 129.8 163.3 106.7 170.6C103.4 171.6 96.4 173.2 93.8 173.6C89.7 174.1 78.7 176.6 75.1 177.8C65 181.1 54.4 188.2 49.9 194.5C39 210.1 36.4 226.8 42.1 245.8C42.5 247.2 42.7 247.9 43.9 251.1C47 259.3 51.8 267.9 56.8 273.8C57.7 274.9 59 276.4 59.6 277.2C63.1 281.9 69.1 287.5 76 292.5C77.1 293.4 78.8 294.7 79.7 295.3C82.2 297.2 85.9 299.7 90.3 302.3C97.5 306.7 99.2 307.6 108.7 312.5C115 315.8 118.1 317.4 122.8 320C124.8 321.1 127 322.3 127.8 322.7C128.6 323 130.5 324.1 132.1 325C137.5 328 139.8 329.3 142.1 330.6C151.1 335.8 164.5 342.5 165.9 342.5C166.4 342.5 166.5 342.4 166.5 342.2ZM194.5 313.7C195.7 313.6 199.1 313.3 202.1 313.1C209.7 312.5 210.2 312.4 215.2 311.1C224.6 308.8 232.8 304.2 243.4 295.5C245.2 294 251.5 289.5 254.4 287.6C257.2 285.8 257.2 285.9 253.5 284.1C237.8 276.7 226.9 277.4 210.8 287C207.5 288.9 207.1 289.2 204.3 291.2C197.1 296.6 193.7 293.2 197.3 284.1C198.6 280.7 198.6 280.8 196.7 279C193.8 276 191.1 275.5 186.9 276.9C177.4 280.3 176.6 301 185.5 309.8C186.7 311 187.9 312.3 188.2 312.7C189 313.9 189.9 314.1 194.5 313.7ZM263.7 282.9C264.7 282.5 267.1 281.6 269.1 281C273.1 279.6 273.1 279.7 274.6 278.3C275.9 277.2 278.2 275.8 280.4 274.9C281.3 274.5 282.6 273.9 283.5 273.4C285.4 272.4 287.3 271.7 289.7 270.9C292 270.2 293.8 269.3 295.5 268.3C296.9 267.4 299.2 266.4 301.7 265.5C304.5 264.5 304.5 264.6 306.5 259.8C307.2 258.3 308.1 256.2 308.6 255.1C310.9 249.7 311.3 243 309.6 235.8C305.5 218.6 285.8 206 265.7 207.7C260.8 208.2 255.6 209.5 252.5 211.3C243.2 216.4 239.1 221.5 234.6 233.6C232.6 238.9 231 240.4 224.3 243.3C223.1 243.8 223 244.2 223.6 245.7C224.3 247.9 224.3 248.2 223.2 251C222.8 252.2 222.7 252.7 222.7 253.8C222.7 254.6 222.5 255.4 222.3 256C222.1 256.8 222 257.3 222.1 257.9C222.4 260.4 222.4 260.8 222.1 262.1C221.6 264.5 222.1 266 224.1 267.9C226.9 270.7 228.1 271 233.8 271.2C237.4 271.3 238.9 271.4 240.5 271.7C244.5 272.4 245.9 272.8 253.6 276C257.2 277.5 260.5 280.4 260.8 282.4C261 283.9 261.1 283.9 263.7 282.9ZM258.8 277.3C255.9 276.7 254.9 276.2 253.9 274.8C251.4 271.4 254.1 268.5 258.2 270C263.6 272.1 269.5 267.7 268.7 262.2C267.9 256.6 273.9 255.5 275.4 261C277.9 269.5 268.2 279.1 258.8 277.3ZM157.4 186.5C157.8 186.3 157.8 185.9 157.6 184.7C156.5 178.8 157.7 171.4 160.3 166.8C160.9 165.8 161.1 165.4 161 164.8C161 164.1 155.7 158.4 154.5 157.8C151.7 156.3 146.7 165.9 145.2 175.5C144.3 180.9 144.4 181.6 146.4 183.1C149.5 185.4 156.1 187.5 157.4 186.5ZM72.8 169.7C77.3 168.4 78.8 168 82.2 167.3C85.9 166.5 89.2 165.9 93.7 165.1C96.7 164.5 98.3 164.2 101.4 163.3C109.5 161 110.1 160.8 115.7 158.5C117.4 157.8 120.1 156.3 123.8 154C132.9 148.5 140 140.4 146.4 128.3C147.1 127 148.3 124.8 149.1 123.4C151.3 119.4 151.2 119.3 142.9 121.4C133.1 123.9 126.1 126.3 116.6 130.5C113.6 131.8 109.5 133.9 109.1 134.3C108.3 135.1 108.6 141.4 109.8 147.4C110.6 152.1 108.9 154.7 106.2 152.7C105.1 151.9 103.2 145.6 102.6 140.8C102.2 138.1 102 138 99.4 139.5C90.2 145.2 80.2 154.5 74.6 162.7C70.8 168.3 70 170 71 170.2C71 170.2 71.9 169.9 72.8 169.7ZM233.9 131.6C255.4 122.9 266.9 103.3 261.1 85.2C258.5 77.4 251.8 66.1 252.6 70.9C252.6 71.2 252.8 72.3 253 73.4C253.9 79 254.2 87.6 253.6 92.1C253.5 93.3 253.3 94.6 253.2 95.1C252.1 105.1 246.7 115.3 237.5 124.6C232.6 129.6 231.5 131 231.9 131.9C232 132.3 232.3 132.2 233.9 131.6ZM113.7 124C127.5 117.8 142 113.5 155.7 111.6C156.7 111.4 158.4 111.2 159.4 111C160.4 110.8 162 110.6 162.9 110.5C163.8 110.4 165.3 110.2 166.2 110.1C168.4 109.8 169.6 109.7 173.7 109.5C175.5 109.4 179.2 109.2 181.8 109C184.4 108.8 187.6 108.6 188.9 108.6C219 107.2 237.7 96.4 242.7 77.4C244.4 71 244 70.3 240.5 73.7C227.8 86.1 206.9 92.3 182.2 91C180.7 90.9 178 90.8 176.2 90.7C174.4 90.6 171.5 90.4 169.8 90.2C165.1 89.8 153 89.8 149.8 90.2C132.8 92.4 119 102.5 113.3 116.8C110.1 124.8 110.1 125.6 113.7 124Z"/></svg>
+      <span class="brand-text"><span class="brand-name">The Lactation Way</span><span class="brand-tag"><span class="t-de" lang="de">Stillberaterin</span><span class="t-en" lang="en">Breastfeeding counsellor</span></span></span>
+    </a>
+    <div class="langs keep" role="group" aria-label="Sprache / Language">
+      <a href="#en" lang="en" data-show-lang="en" title="English">EN</a>
+      <a href="#de" lang="de" data-show-lang="de" title="Deutsch">DE</a>
+    </div>
+    <button class="dim" type="button" data-dim aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.400 14.300A8.600 8.600 0 0 1 9.700 3.600a8.600 8.600 0 1 0 10.700 10.700Z" fill="currentColor"/></svg><span class="vh">Seite abdunkeln / Dim the page</span></button>
+  </div>
+</header><main class="text-page">
+  <div class="text">
+    <p class="back"><a href="/" class="t-en" lang="en">Back to the home page</a><a href="/de/" class="t-de" lang="de">Zurück zur Startseite</a></p>
+    <div class="t-de" lang="de" data-title="Impressum | The Lactation Way"><h1>Impressum</h1>
+<p class="lead">Legal notice under German law (§ 5 DDG).</p>
+<h2>Angaben gemäß § 5 DDG</h2>
+<div class="card"><p><strong>Neeraja Kuttuva Yathish Kumar</strong><br>The Lactation Way, Stillberatung<br>Ringbahnstraße 6<br>10711 Berlin<br>Deutschland</p></div>
 <h2>Kontakt</h2>
 <p>E-Mail: <a href="mailto:neerajakuttuva@gmail.com">neerajakuttuva@gmail.com</a><br>Instagram: <a href="https://www.instagram.com/the_lactation_way/" target="_blank" rel="noopener">@the_lactation_way</a></p>
 <h2>Berufsbezeichnung</h2>
 <p>Stillberaterin. Die Berufsbezeichnung ist in Deutschland gesetzlich nicht geregelt.</p>
 <p>Qualifikation: Certified Advanced Lactation Enabler (CALE), zertifiziert durch Breastfeeding Support for Indian Mothers (BSIM), Indien.</p>
 <p>Die Beratung ist rein edukativ. Es werden keine Diagnosen gestellt, keine Behandlungen durchgeführt und keine Medikamente verordnet.</p>
-<h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+<h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
 <p>Neeraja Kuttuva Yathish Kumar, Ringbahnstraße 6, 10711 Berlin</p>
 <h2>Verbraucherstreitbeilegung</h2>
 <p>Ich bin nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
 <h2>Haftung für Inhalte</h2>
-<p>Die Inhalte dieser Website wurden mit Sorgfalt erstellt. Sie dienen der allgemeinen Information und ersetzen keine ärztliche oder hebammenbezogene Beratung. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte kann keine Gewähr übernommen werden.</p>
+<p>Die Inhalte dieser Website wurden mit Sorgfalt erstellt. Sie dienen der allgemeinen Information und ersetzen weder ärztliche Beratung noch die Betreuung durch eine Hebamme. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte kann keine Gewähr übernommen werden.</p>
 <h2>Haftung für Links</h2>
 <p>Diese Website enthält Links zu externen Websites Dritter, auf deren Inhalte ich keinen Einfluss habe. Für diese Inhalte ist der jeweilige Anbieter verantwortlich. Bei Bekanntwerden von Rechtsverletzungen werden entsprechende Links umgehend entfernt.</p>
 <h2>Urheberrecht</h2>
 <p>Texte, Logo und Fotos auf dieser Website sind urheberrechtlich geschützt. Eine Verwendung ohne vorherige Zustimmung ist nicht gestattet.</p>
 </div>
-<div class="l-en" lang="en" data-title-en="Legal notice · The Lactation Way"><h1>Legal notice</h1>
-<p class="sub">Impressum under German law (§ 5 DDG).</p>
-<p class="note-en">This is an English translation for convenience. The German version is legally binding.</p>
-<h2>Information pursuant to § 5 DDG</h2>
-<div class="box"><p><strong>Neeraja Kuttuva Yathish Kumar</strong><br>The Lactation Way, breastfeeding counselling<br>Ringbahnstraße 6<br>10711 Berlin<br>Germany</p></div>
+    <div class="t-en" lang="en" data-title="Legal notice | The Lactation Way"><h1>Legal notice</h1>
+<p class="lead">Impressum under German law (§ 5 DDG).</p>
+<p class="note">This is an English translation for convenience. The German version is legally binding.</p>
+<h2>Information pursuant to § 5 DDG</h2>
+<div class="card"><p><strong>Neeraja Kuttuva Yathish Kumar</strong><br>The Lactation Way, breastfeeding counselling<br>Ringbahnstraße 6<br>10711 Berlin<br>Germany</p></div>
 <h2>Contact</h2>
 <p>Email: <a href="mailto:neerajakuttuva@gmail.com">neerajakuttuva@gmail.com</a><br>Instagram: <a href="https://www.instagram.com/the_lactation_way/" target="_blank" rel="noopener">@the_lactation_way</a></p>
 <h2>Professional title</h2>
 <p>Breastfeeding counsellor (Stillberaterin). This title is not legally regulated in Germany.</p>
 <p>Qualification: Certified Advanced Lactation Enabler (CALE), certified by Breastfeeding Support for Indian Mothers (BSIM), India.</p>
 <p>Consultations are purely educational. No diagnoses are made, no treatments are carried out and no medication is prescribed.</p>
-<h2>Responsible for content under § 18 (2) MStV</h2>
+<h2>Responsible for content under § 18 (2) MStV</h2>
 <p>Neeraja Kuttuva Yathish Kumar, Ringbahnstraße 6, 10711 Berlin</p>
 <h2>Consumer dispute resolution</h2>
 <p>I am neither willing nor obliged to take part in dispute resolution proceedings before a consumer arbitration board.</p>
@@ -100,21 +71,12 @@ html[data-lang="de"] .l-en, html[data-lang="en"] .l-de { display: none !importan
 <h2>Copyright</h2>
 <p>Texts, logo and photos on this website are protected by copyright. They may not be used without prior permission.</p>
 </div>
-</div></main>
-<footer><div class="wrap"><span>© 2026 The Lactation Way</span><span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html"><span class="l-de">Datenschutz</span><span class="l-en">Privacy policy</span></a></span></div></footer>
-<script>
-(function () {
-  var root = document.documentElement, btns = document.querySelectorAll(".lang button");
-  function apply(l) {
-    l = l === "en" ? "en" : "de";
-    root.setAttribute("data-lang", l); root.lang = l;
-    btns.forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-lang") === l ? "true" : "false"); });
-    var t = document.querySelector("[data-title-" + l + "]"); if (t) document.title = t.getAttribute("data-title-" + l);
-  }
-  btns.forEach(function (b) { b.addEventListener("click", function () { var l = b.getAttribute("data-lang"); apply(l); try { localStorage.setItem("tlw-lang", l); } catch (e) {} }); });
-  var saved = null; try { saved = localStorage.getItem("tlw-lang"); } catch (e) {}
-  apply(saved || ((navigator.language || "").toLowerCase().indexOf("de") === 0 ? "de" : "en"));
-})();
-</script>
+  </div>
+</main>
+<footer class="foot"><div class="wrap">
+  <ul class="foot-links"><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html"><span class="t-de" lang="de">Datenschutz</span><span class="t-en" lang="en">Privacy policy</span></a></li></ul>
+  <p class="small">© 2026 The Lactation Way</p>
+</div></footer>
+<script src="assets/site.js?v=6334fe8c" defer></script>
 </body>
 </html>

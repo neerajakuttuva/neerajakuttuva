@@ -1,0 +1,321 @@
+# English text of the website. Edit the words here, then run: python3 _src/build.py
+# All feeding and safety advice comes from the guide "Your first 7 days of breastfeeding" (page numbers in comments).
+# Lines marked ADDED are not in the guide.
+lang: en
+name: English
+path: ""
+og_locale: en_GB
+title: "Breastfeeding support in Berlin and online | The Lactation Way"
+description: "Breastfeeding counsellor in Berlin. Calm, judgement-free help with latching, painful feeds and milk supply. Home visits in Berlin, online worldwide."
+share_title: "Let's normalize asking for help."
+share_text: "Breastfeeding support with Neeraja. Home visits in Berlin, online consultations worldwide."
+
+ui:
+  skip: "Skip to content"
+  tagline: "Breastfeeding counsellor"
+  menu: "Open menu"
+  close: "Close menu"
+  nav_label: "Main"
+  lang_label: "Language"
+  dim: "Dim the page for night feeds"
+  dim_short: "Dim the page"
+  bright_short: "Brighten the page"
+  book: "Book a consult"
+  urgent: "Medical help"
+  quick: "Quick access"
+  quick_call: "Numbers to call"
+  quick_send: "Send your message"
+nav:
+  - {to: "#services", text: "Feeding help"}
+  - {to: "#urgent", text: "Medical help"}
+  - {to: "#first-week", text: "First week", menu_only: true}
+  - {to: "#about", text: "About"}
+  - {to: "#resources", text: "Free resources"}
+  - {to: "#faq", text: "Questions"}
+
+hero:
+  title: "Let's normalize asking for help."
+  intro: "I'm Neeraja, a <a href=\"#certification\">certified breastfeeding counsellor</a> and mother of two. I help you prepare while you're pregnant, and I'm there when latching is hard, feeding hurts or milk seems low."
+  where: "At your home in Berlin or online, in English, Tamil or Sourashtra."
+  second: "Help with feeding"
+  night: "It's {time}. You're not the only one awake."
+  night_button: "Dim the page"
+  face_alt: "Neeraja"
+
+help:
+  title: "What's going on right now?"
+  lead: "Tap what fits for first steps from my guide."
+  ill: "My baby seems ill or won't wake."      # ADDED
+  who_today: "Who to call today"
+  cta: "Book a consult about this"
+  other: "Pumping or combining with bottles? That's welcome here too."      # page 14
+  other_link: "Write to me"
+  scope: "This advice is for healthy babies born at full term. If your baby was born early or has a medical condition, ask your midwife or doctor first."      # ADDED, page 15 in substance
+  count:                           # pages 10 and 12. The numbers come from NAPPIES in build.py
+    title: "First, count the wet nappies"
+    lead: "At least this many in 24 hours:"
+    day: "Day"
+    from: "{n}+"
+    wet: "Wet"
+  labels:
+    do: "Try this first"
+    can: "What you can do"
+    help: "Here's how you can help"
+    list: "Your checklist"
+    cues: "Your baby's feeding cues"
+    common: "Good to know"
+    signs: "Signs of a good latch"
+    enough: "Signs your baby is getting enough"
+    notlow: "On their own, these don't mean low supply"
+    ask: "Get support if"
+    today: "Get medical care today if"
+    hear: "What she needs to hear"
+  topics:
+    - id: pain                     # pages 8, 11, 12
+      say: "It hurts when I feed."
+      blocks:
+        - {kind: do, steps: ["Gently break the suction with a clean finger and try again.", "Hold your baby close, tummy facing you, with their nose opposite your nipple.", "Wait for a wide-open mouth, then bring your baby towards the breast, chin first."]}
+        - {kind: common, text: "Mild, temporary nipple sensitivity is common. So are mild cramps in your womb while you feed. But breastfeeding should not be something you endure in pain."}
+        - {kind: ask, items: ["nipple pain is severe or doesn't go away", "your nipples are cracked or bleeding", "your breast is swollen and painful"]}
+        - {kind: today, items: ["you have a fever or chills and your breast hurts or is red"]}
+    - id: latch                    # pages 7, 8, 11, 12
+      say: "My baby won't latch."
+      count: "Fewer than this, or your baby isn't feeding well?"
+      blocks:
+        - {kind: do, steps: ["Hold your baby close, tummy facing you.", "Position their nose opposite your nipple.", "Wait for a wide-open mouth.", "Bring your baby towards the breast, chin first."]}
+        - {kind: common, text: "If full breasts make latching difficult, gently hand express a little milk to soften the area around the nipple. If your baby is too upset to latch, try cuddling or skin-to-skin contact first."}
+        - {kind: signs, items: ["Mouth wide open", "Chin touching the breast", "Rounded cheeks while sucking", "Rhythmic sucking and swallowing", "Feeding feels comfortable"]}
+        - {kind: ask, items: ["your baby keeps struggling to latch"]}
+    - id: supply                   # pages 6, 9, 12
+      say: "I'm worried I don't have enough milk."
+      count: "Fewer than this, poor feeding, too much weight lost, or no noticeable increase in your milk by day 5?"
+      week_link: "See the nappies to expect in week one"
+      blocks:
+        - {kind: enough, items: ["Rhythmic sucking and swallowing", "Wet and dirty nappies that match their age", "Weight gain after the first newborn weight loss"]}
+        - {kind: notlow, items: ["Soft breasts", "Not leaking milk", "Frequent breastfeeding", "Expressing only a small amount of milk"]}
+        - {kind: common, text: "Worried about how much your baby is drinking? Don't wait. Ask your midwife or doctor to look at feeding, nappies and weight together."}
+    - id: cluster                  # pages 5, 12
+      say: "My baby wants to feed all the time."
+      count: "Fewer than this, not feeding well or unusually sleepy?"
+      blocks:
+        - {kind: common, text: "This is often cluster feeding: several feeds close together, often within a few hours. In the early days, expect 8 to 12 or more feeds in 24 hours. Frequent feeding alone does not mean low milk supply."}
+        - {kind: can, items: ["Follow your baby's feeding cues.", "Enjoy skin-to-skin contact.", "Eat well, stay hydrated and accept help."]}
+    - id: pregnant                 # pages 3, 7
+      say: "I'm pregnant and want to be ready."
+      blocks:
+        - {kind: list, items: [{text: "Learn how to position and latch your baby", to: "#help-latch"}, "Discuss skin-to-skin contact with your birth team", "Learn about hand expression", "Prepare your family to support you", "Keep professional support contacts handy"]}
+        - {kind: cues, rows: [["Early", "opening the mouth, turning the head, stirring from sleep"], ["Then", "hands to the mouth, stretching, moving more"], ["Late", "crying"]]}
+        - {kind: common, text: "Your body starts producing colostrum, the first milk, during pregnancy. Not leaking any does not mean low milk supply after birth."}
+    - id: check                    # pages 8, 9, 15
+      say: "I just want to know I'm doing it right."
+      count: "Fewer than this, or your baby isn't feeding well?"
+      week_link: "See the nappies to expect in week one"
+      blocks:
+        - {kind: signs, items: ["Mouth wide open", "Chin touching the breast", "Rounded cheeks while sucking", "Rhythmic sucking and swallowing", "Feeding feels comfortable"]}
+        - {kind: enough, items: ["Rhythmic sucking and swallowing", "Wet and dirty nappies that match their age", "Weight gain after the first newborn weight loss"]}
+        - {kind: common, text: "You don't need to know everything from day one. Worried about how much your baby is drinking? Don't wait. Ask your midwife or doctor to check."}
+    - id: partner                  # page 13
+      say: "I'm the partner. How can I help?"
+      count: "Fewer than this, or the baby isn't feeding well?"
+      cta: "Write to me for her"
+      blocks:
+        - {kind: help, items: ["Bring her meals and water", "Help with household chores", "Change nappies and comfort the baby", "Protect her rest and manage visitors", "Encourage her without questioning her milk supply", "Help her get professional support when she needs it"]}
+        - {kind: hear, quotes: ["Take your time.", "I'm here for you.", "We'll figure this out together."]}
+
+week:                              # pages 4, 5, 6, 7, 9, 10, 12
+  title: "The first week, nappy by nappy"
+  lead: "Tap your baby's day to see what to expect in 24 hours."
+  day: "Day"
+  days_label: "Choose a day"
+  wet: "wet"
+  dirty: "dirty"
+  wet_line: ["At least 1 wet nappy", "At least {n} wet nappies"]
+  dirty_line: ["At least 1 dirty nappy", "At least {n} dirty nappies"]
+  poo: {dark: "dark and sticky", green: "green or brown", yellow: "yellow and loose"}
+  less_title: "Fewer than this in 24 hours?"
+  less: "Call your midwife or doctor today."
+  less_now: "Hard to wake, or refusing all feeds?"
+  less_day1: "Hard to wake, refusing all feeds, or yellow skin or eyes on day 1?"
+  less_now_link: "Get medical help now"
+  stains: "Also for orange-red stains in the nappy."                                   # days 3 and 4
+  stains_black: "Also for orange-red stains, poo that is still black, or milk that hasn't noticeably increased."  # from day 5
+  remember: "Remember"
+  days:
+    - title: "The first 24 hours"
+      text: "Your baby is adjusting to life outside the womb, and both of you are learning something new."
+      items: ["Enjoy skin-to-skin contact as soon as it is safe for you both.", "Aim to breastfeed within the first hour, if possible.", "Colostrum, your first milk, naturally comes in small amounts.", "Offer the breast whenever your baby shows feeding cues, and gently wake them if needed."]
+      remember: "Some newborns are sleepy. If your baby isn't feeding well, tell your maternity care team right away."
+    - title: "Why is my baby feeding again?"
+      text: "Just when you think you've finished, your baby wants more. That's cluster feeding: several feeds close together, often within a few hours."
+      items: ["Expect 8 to 12 or more feeds in 24 hours.", "Follow your baby's feeding cues. Sleepy newborns may need waking for feeds.", "Eat well, stay hydrated and accept help."]
+      remember: "Frequent feeding alone does not mean low milk supply. But a baby who isn't feeding well or is unusually sleepy needs to be seen today."
+    - title: "Catch the early cues"
+      text: "Your baby tells you they're hungry before they start crying."
+      items: ["Early: opening the mouth, turning the head, stirring from sleep.", "Then: hands to the mouth, stretching, moving more.", "Late: crying. If your baby is too upset to latch, try cuddling or skin-to-skin contact first."]
+      remember: "Frequent, effective feeding helps establish your milk supply."
+    - title: "Your milk supply is increasing"
+      text: "Around days 2 to 5, many mothers notice an increase in milk production."
+      items: ["Your breasts may feel fuller or heavier.", "Swallowing becomes more noticeable.", "The number of wet nappies goes up."]
+      remember: "Breast fullness alone does not measure milk supply. If your baby doesn't seem to be getting enough, don't wait until day 5 to get help."
+    - title: "Has your milk increased?"
+      text: "If it hasn't noticeably increased by now, call your midwife or doctor today."
+      items: ["Listen for rhythmic sucking and swallowing.", "If breast fullness makes latching difficult, gently hand express a little milk first.", "Feeding should feel comfortable."]
+      remember: "From today, expect at least 6 wet nappies in 24 hours."
+    - title: "Look at the whole picture"
+      text: "Milk intake is best judged by feeding, nappies and weight together. One worrying sign is enough to call."
+      items: ["Soft breasts, or breasts that don't leak, don't mean low supply on their own.", "Frequent or clustered feeds are still common.", "Protect your rest and let others help."]
+      remember: "Pain that doesn't go away, or trouble latching, deserves professional support."
+    - title: "You've made it through the first week"
+      text: "Your milk keeps changing gradually over the first two weeks."
+      items: ["Keep expecting at least 6 wet and 2 dirty nappies a day.", "Weight gain after the first newborn weight loss is a good sign.", "Fever or chills, and your breast hurts or is red? Get medical care today."]
+      remember: "You don't have to do this perfectly. If something worries you, ask."
+  source: "Your baby's nappies can tell you a lot about their milk intake. The numbers are from my free guide, for healthy babies born at full term. <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/\" rel=\"noopener\" target=\"_blank\">The NHS</a> also gives at least 6 wet nappies a day from day 5."
+  table: "Show the numbers as a table"
+  th: ["Day", "Wet", "Dirty", "Colour"]
+
+urgent:                            # page 12
+  title: "Medical help"
+  lead: "Don't wait for a reply from me. Not sure? Choose the more urgent one."      # ADDED
+  call:
+    title: "Call 112 now if your baby"
+    items: ["doesn't respond or won't wake up", "has blue lips", "has trouble breathing"]      # the guide says "unresponsive"
+    button: "Call 112"
+    note: "Outside the EU, call your local emergency number."      # ADDED
+  go:                              # the guide says "Immediate medical help". The place to go and the driving advice are ADDED (driving: NHS)
+    title: "Go to a children's emergency department now if your baby"
+    items: ["is hard to wake or refuses all feeds", "has a fever (38 °C or higher) or a temperature below 36 °C", "has jaundice (yellow skin or eyes) in the first 24 hours after birth"]
+    where: "In Germany, look for a \"Kindernotaufnahme\"."
+    note: "Let someone else drive. Alone or not sure?"
+  today:
+    title: "Call your doctor or midwife today"
+    when: "Call today if"
+    items: [{text: "there are fewer wet or dirty nappies than expected", to: "#first-week"}, "there are orange-red stains in the nappy after day 2, or the poo is still black on day 5", "your baby has jaundice, is feeding poorly or is unusually sleepy", "your baby has lost too much weight", "your milk hasn't noticeably increased by day 5", "you have a fever or chills and your breast hurts or is red"]
+    closed: "Practice closed?"
+    button: "Call 116117"
+    note: "Germany's medical on-call service. Free, day and night."      # ADDED
+  # ADDED, from the NHS page
+  jaundice: "Jaundice is harder to see on brown or black skin. Look for yellow in the whites of the eyes, under the tongue and inside the cheeks, in good light (<a href=\"https://www.nhs.uk/conditions/jaundice-newborn/\" rel=\"noopener\" target=\"_blank\">NHS</a>)."
+
+about:
+  title: "Hi, I'm Neeraja. So glad you're here."
+  letter:                          # from pages 2 and 14 of the guide
+    - "I have two children, and becoming a mother is what made me want to learn how breastfeeding really works. Now I support other mothers through it."
+    - "Breastfeeding may be natural, but that doesn't mean it always comes naturally. If you're tired, sore or unsure whether your baby is getting enough, you don't have to work it out alone."
+    - "I trained as a computer science engineer before this, so I like to take a problem one small step at a time. We can talk in English, Tamil or Sourashtra. I also speak a little German."
+    - "You don't have to do this perfectly."
+  bye: "With love,"
+  sign: "Neeraja"
+  photo_alt: "Portrait of Neeraja Kuttuva Yathish Kumar"
+  cert_title: "Certified Advanced Lactation Enabler (CALE)"
+  cert_text: "The highest level of the three-level lactation programme by Breastfeeding Support for Indian Mothers (BSIM): Elementary, Intermediate and Advanced. The course was designed by an International Board Certified Lactation Consultant (IBCLC)."
+  limits: "I teach and guide. I don't diagnose, treat or prescribe, and I don't replace your midwife or doctor."
+
+book:
+  title: "Book a consult"
+  lead: "Writing to me costs nothing. I'll reply with times and the price, and then you decide."
+  warn: "Baby hard to wake, feverish, not feeding well, or too few wet nappies?"      # ADDED
+  warn_link: "Get medical help first"
+  preview: "Your message, ready to send"
+  paste: "The Instagram button copies this text. In the chat, press and hold the text field and tap Paste."
+  paste_ig: "You're inside Instagram. The button copies this text and opens our chat. If it doesn't open, close this page, tap Message on my profile, then press and hold to paste."
+  add: "Tap to add a sentence"
+  more: "Add age, place or language"
+  q_topic: "What's going on?"
+  q_age: "How old is your baby?"
+  q_place: "Where should we meet?"
+  q_lang: "Which language feels right?"
+  topics: {pain: "Pain", latch: "Latching", supply: "Milk supply", cluster: "Constant feeding", pump: "Pumping or bottles", check: "Is it going well?", pregnant: "I'm pregnant", partner: "I'm the partner"}
+  ages: {w1: "First week", w2: "Second week", w6: "2 to 6 weeks", m6: "6 weeks to 6 months", older: "Older"}
+  places: {home: "At home in Berlin", online: "Online"}
+  langs: {en: "English", ta: "Tamil", sz: "Sourashtra"}
+  send_ig: "Copy and open Instagram"
+  send_mail: "Send by email"
+  mail_short: "Email"
+  copied: "Copied. In the chat with me, press and hold the text field and tap Paste."
+  added: "Added: {text}"
+  removed: "Removed: {text}"
+  empty: "Your message is empty. Type something or tap a detail."
+  copy_failed: "Copying didn't work here. The text is marked: tap Copy, then open Instagram."
+  mail_hint: "If no email app opens, copy the message and write to {email}."
+  mail_copied: "Your message is copied too. If no email app opens, write to {email} and paste it."
+  stuck: "Nothing opens? Find me on Instagram as {handle}, or write to {email}."
+  copy_only: "Copy the message"
+  privacy: "Nothing leaves this page until you send it yourself. Please keep detailed health information for our conversation."
+  message:
+    subject: "Booking a consult"
+    hello: "Hi Neeraja, I'd like to book a consult."
+    ask: "When would you have time?"
+    me:
+      pain: "It hurts when I feed."
+      latch: "My baby has trouble latching."
+      supply: "I'm worried I don't have enough milk."
+      cluster: "My baby wants to feed all the time."
+      pump: "I'd like help with pumping or bottles."
+      check: "I'd like to know if feeding is going well."
+      pregnant: "I'm pregnant and want to prepare for breastfeeding."
+      w1: "My baby is less than a week old."
+      w2: "My baby is 1 to 2 weeks old."
+      w6: "My baby is 2 to 6 weeks old."
+      m6: "My baby is between 6 weeks and 6 months old."
+      older: "My baby is over 6 months old."
+      home: "A home visit in Berlin would be great."
+      online: "Online works well for me."
+      en: "English is fine for me."
+      ta: "I'd love to speak Tamil."
+      sz: "I'd love to speak Sourashtra."
+    partner:
+      partner: "I'm writing for my partner."
+      pain: "It hurts when she feeds."
+      latch: "Our baby has trouble latching."
+      supply: "She's worried she doesn't have enough milk."
+      cluster: "Our baby wants to feed all the time."
+      pump: "She'd like help with pumping or bottles."
+      check: "We'd like to know if feeding is going well."
+      pregnant: "She's pregnant and we want to prepare for breastfeeding."
+      w1: "Our baby is less than a week old."
+      w2: "Our baby is 1 to 2 weeks old."
+      w6: "Our baby is 2 to 6 weeks old."
+      m6: "Our baby is between 6 weeks and 6 months old."
+      older: "Our baby is over 6 months old."
+      home: "A home visit in Berlin would be great."
+      online: "Online works well for us."
+      en: "English is fine for us."
+      ta: "We'd love to speak Tamil."
+      sz: "We'd love to speak Sourashtra."
+  next_title: "What happens next"
+  next:
+    - {title: "I reply", text: "With available times, next steps and the price, before you book anything."}
+    - {title: "A few questions", text: "About the birth, feeding so far and your goals, so I know what you've already tried."}
+    - {title: "We meet", text: "At your home in and around Berlin, or on a video call from anywhere. You feed your baby as usual, I watch and answer your questions, and we agree what to try next."}
+    - {title: "I check in", text: "A few days later, to see how it's going and adjust the plan."}
+
+resources:
+  title: "Free resources"
+  item_title: "Your first 7 days of breastfeeding"
+  text: "What to expect, what to do and when to seek help, day by day. With references to the NHS, the CDC and NICE."
+  button: "Open the free guide"
+  meta: "PDF, 15 pages, in English"
+  in_app: "To keep it, or if it stays empty, open this page in your normal browser from the menu at the top."
+  share: "Share the guide"
+  shared: "Link copied."
+  cover_alt: "Cover of the guide: Your first 7 days of breastfeeding"
+  page_alts: ["Page about days 2 and 3: Why is my baby feeding again?", "Page with the nappy guide"]
+
+faq:
+  title: "Questions about booking"
+  items:
+    - {q: "When should I book a consult?", a: "While you're pregnant, or any time after the birth. Reaching out early can help address feeding concerns before they become more challenging."}
+    - {q: "What does a consultation cost?", a: "It depends on the type of session and whether it is a home visit or online. Send me a message and I'll share my current prices before you book."}
+    - {q: "How long is a session?", a: "A first consultation usually takes 60 to 90 minutes, so we have time to go through a full feed together. Follow-ups are shorter."}
+    - {q: "How do online consultations work?", a: "We meet on a video call at a time that suits you. You feed your baby as usual, and we go through latch, positioning and all your questions together. You can join from anywhere in the world."}
+
+footer:
+  line: "One feed, one day, one step at a time."
+  disclaimer: "The information on this site is general and does not replace medical advice, diagnosis or treatment."
+  channel: "WhatsApp channel: tips and updates"
+  instagram: "Instagram"
+  email: "Email"
+  imprint: "Impressum"
+  privacy: "Privacy policy"
+  copyright: "© 2026 The Lactation Way"
+  logo_alt: "The Lactation Way logo: Nurture, Bond, Trust"

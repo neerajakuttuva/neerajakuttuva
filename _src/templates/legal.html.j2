@@ -1,0 +1,17 @@
+{% include "_plain_head.html.j2" %}
+<body class="plain">
+{% include "_plain_top.html.j2" %}
+<main class="text-page">
+  <div class="text">
+    <p class="back"><a href="{{ home }}" class="t-en" lang="en">Back to the home page</a><a href="{{ home_de }}" class="t-de" lang="de">Zurück zur Startseite</a></p>
+    <div class="t-de" lang="de" data-title="{{ title_de }}">{{ de }}</div>
+    <div class="t-en" lang="en" data-title="{{ title_en }}">{{ en }}</div>
+  </div>
+</main>
+<footer class="foot"><div class="wrap">
+  <ul class="foot-links"><li><a href="{{ r }}impressum.html">Impressum</a></li><li><a href="{{ r }}datenschutz.html"><span class="t-de" lang="de">Datenschutz</span><span class="t-en" lang="en">Privacy policy</span></a></li></ul>
+  <p class="small">© 2026 The Lactation Way</p>
+</div></footer>
+<script src="{{ r }}assets/site.js?v={{ v.js }}" defer></script>
+</body>
+</html>
