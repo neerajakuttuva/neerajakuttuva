@@ -504,7 +504,6 @@ html:not(.js) .ask, html:not(.js) #paste { display: none; }
   #bar-send .btn.line { flex: 0 1 auto; }
   .thumb-bar .status { flex: 1 0 100%; font-size: .9375rem; line-height: 1.35; }
   #bar-send { flex-wrap: wrap; }
-  #bar-book:not(.alert) .med, #bar-book.alert .go-book { background: transparent; color: var(--head); }
 }
 
 /* ---------- plain pages: legal texts, 404 ---------- */

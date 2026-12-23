@@ -37,6 +37,7 @@ They are in `NAPPIES` in `build.py` and come from page 10 of the guide. Change t
 ## Safety rules
 
 - Plum means immediately, lilac means today. These are the colours of the guide.
+- Neeraja does not offer medical help, and nothing on the page may look as if she did: no "Medical help" in the menu or on a button. The page only says when to call a midwife, a doctor or 112.
 - A danger sign never leads only to a booking. Its box links to the medical section.
 - On a phone, what a tap promises is on the screen right after the tap. The warning comes before the reassurance.
 - The same sign gets the same answer everywhere on the page.

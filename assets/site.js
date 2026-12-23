@@ -319,7 +319,7 @@
   var goal = location.hash && document.getElementById(location.hash.slice(1));
   if (goal && goal.tagName === "DETAILS") goal.open = true;
 
-  /* ---- within reach of the thumb: medical help and booking. In the medical part the two numbers to call,
+  /* ---- within reach of the thumb: booking. Beside the emergency advice the two numbers to call,
      while the message is being written the send buttons. A bar steps aside while its own buttons are on the screen. ---- */
   var bars = { book: $("#bar-book"), call: $("#bar-call"), send: $("#bar-send") };
   if (bars.book && "IntersectionObserver" in window) {
@@ -343,12 +343,6 @@
     Object.keys(zones).forEach(function (k) { if (zones[k]) { zones[k].setAttribute("data-zone", k); watch.observe(zones[k]); } });
     // the first buttons count as "still there" until they have left through the top, however fast or far the page jumps
     new IntersectionObserver(function (list) { seen.hero = list[list.length - 1].isIntersecting; show(); }, { rootMargin: "-70px 0px 200000px 0px" }).observe($(".hero .acts"));
-    // while a medical box is on screen, medical help is the louder of the two buttons. Both keep their places.
-    var alerts = [], look = new IntersectionObserver(function (list) {
-      list.forEach(function (e) { var i = alerts.indexOf(e.target); if (e.isIntersecting && i < 0) alerts.push(e.target); if (!e.isIntersecting && i > -1) alerts.splice(i, 1); });
-      bars.book.classList.toggle("alert", alerts.length > 0);
-    }, { rootMargin: "-70px 0px -84px 0px" });
-    $$(".k-today, .triage").forEach(function (el) { look.observe(el); });
   }
 
   /* ---- the pen waits until the drawing is on the screen ---- */

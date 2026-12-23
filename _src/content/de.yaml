@@ -21,13 +21,11 @@ ui:
   dim_short: "Seite abdunkeln"
   bright_short: "Seite aufhellen"
   book: "Termin anfragen"
-  urgent: "Ärztliche Hilfe"
   quick: "Schnellzugriff"
   quick_call: "Notrufnummern"
   quick_send: "Nachricht senden"
 nav:
   - {to: "#services", text: "Stillhilfe"}
-  - {to: "#urgent", text: "Ärztliche Hilfe"}
   - {to: "#first-week", text: "Erste Woche", menu_only: true}
   - {to: "#about", text: "Über mich"}
   - {to: "#resources", text: "Leitfaden"}
@@ -137,7 +135,8 @@ week:
   less: "Ruf noch heute deine Hebamme oder die Kinderarztpraxis an."
   less_now: "Kaum zu wecken, oder will gar nicht trinken?"
   less_day1: "Kaum zu wecken, will gar nicht trinken, oder sind Haut oder Augen schon am ersten Tag gelb?"
-  less_now_link: "Hol sofort medizinische Hilfe"
+  less_now_say: "Das Baby braucht sofort ärztliche Hilfe."
+  less_now_link: "Wen du anrufen kannst"
   stains: "Auch bei orangeroten Flecken in der Windel."
   stains_black: "Auch bei orangeroten Flecken, wenn der Stuhl noch schwarz ist oder deine Milch nicht spürbar mehr geworden ist."
   remember: "Denk daran"
@@ -175,8 +174,8 @@ week:
   th: ["Tag", "Nass", "Mit Stuhl", "Farbe"]
 
 urgent:
-  title: "Ärztliche Hilfe"
-  lead: "Warte nicht auf eine Antwort von mir. Unsicher? Nimm die dringendere Stufe."      # ERGÄNZT
+  title: "Wann zur Hebamme oder zum Arzt?"
+  lead: "Medizinische Hilfe geben nur Hebammen, Ärztinnen, Ärzte und anderes medizinisches Fachpersonal, nicht ich. Unsicher? Nimm die dringendere Stufe."      # ERGÄNZT
   call:
     title: "Ruf sofort die 112, wenn dein Baby"
     items: ["nicht reagiert oder nicht aufwacht", "blaue Lippen hat", "Atemprobleme hat"]      # im Leitfaden: "unresponsive"
@@ -214,8 +213,8 @@ book:
   title: "Termin anfragen"
   lead: "Schreiben kostet nichts. Ich antworte dir mit freien Terminen und dem Preis, dann entscheidest du."
   lang_note: "Die Beratung ist auf Englisch, Tamil oder Sourashtra. Schreiben kannst du mir auf Deutsch."
-  warn: "Dein Baby ist kaum zu wecken, hat Fieber, trinkt nicht richtig oder hat zu wenige nasse Windeln?"      # ERGÄNZT
-  warn_link: "Hol dir erst ärztliche Hilfe"
+  warn: "Dein Baby ist kaum zu wecken, hat Fieber, trinkt nicht richtig oder hat zu wenige nasse Windeln? Dann brauchst du eine Hebamme oder Arztpraxis, nicht mich."      # ERGÄNZT
+  warn_link: "Wen du anrufen kannst"
   preview: "Deine fertige Nachricht"
   paste: "Der Instagram-Knopf kopiert diesen Text. Halte im Chat das Textfeld gedrückt und tippe auf \"Einfügen\"."
   paste_ig: "Du bist gerade in Instagram. Der Knopf kopiert diesen Text und öffnet unseren Chat. Klappt das nicht, schließ diese Seite, tippe in meinem Profil auf \"Nachricht\" und füge den Text dort ein."
@@ -312,7 +311,7 @@ faq:
 
 footer:
   line: "Tag für Tag, Schritt für Schritt."
-  disclaimer: "Die Informationen auf dieser Seite sind allgemein und ersetzen keine medizinische Beratung, Diagnose oder Behandlung."
+  disclaimer: "Ich biete Stillberatung an, keine medizinische Hilfe. Die bekommst du nur von Hebammen, Ärztinnen, Ärzten und anderem medizinischen Fachpersonal. Die Informationen auf dieser Seite sind allgemein und ersetzen keine medizinische Beratung, Diagnose oder Behandlung."
   channel: "WhatsApp-Kanal: Tipps und Neuigkeiten"
   instagram: "Instagram"
   email: "E-Mail"

@@ -61,7 +61,7 @@
 
 <main id="main">
 {% macro item(i) %}{% if i is mapping %}<a href="{{ i.to }}">{{ i.text }}</a>{% else %}{{ i }}{% endif %}{% endmacro %}
-{% macro band(text) %}<a class="band" href="#urgent"><span>{{ text }}</span> <b>{{ c.week.less_now_link }}</b></a>{% endmacro %}
+{% macro band(text) %}<a class="band" href="#urgent"><span>{{ text }} {{ c.week.less_now_say }}</span> <b>{{ c.week.less_now_link }}</b></a>{% endmacro %}
 
 <section class="hero">
   <div class="wrap">
@@ -316,7 +316,7 @@
   </div>
 </footer>
 
-<nav class="thumb-bar" id="bar-book" aria-label="{{ c.ui.quick }}" hidden><a class="btn med" href="#urgent">{{ c.ui.urgent }}</a><a class="btn go-book" href="#contact">{{ c.ui.book }}</a></nav>
+<nav class="thumb-bar" id="bar-book" aria-label="{{ c.ui.quick }}" hidden><a class="btn go-book" href="#contact">{{ c.ui.book }}</a></nav>
 <nav class="thumb-bar" id="bar-call" aria-label="{{ c.ui.quick_call }}" hidden><a class="btn" href="tel:112">{{ c.urgent.call.button }}</a><a class="btn line" href="tel:116117">{{ c.urgent.today.button }}</a></nav>
 <nav class="thumb-bar" id="bar-send" aria-label="{{ c.ui.quick_send }}" hidden><p class="status" aria-hidden="true"></p><a class="btn" href="https://ig.me/m/the_lactation_way" target="_blank" rel="noopener" data-send="ig">{{ c.book.send_ig }}</a><a class="btn line" href="mailto:{{ email }}" data-send="mail" aria-label="{{ c.book.send_mail }}">{{ c.book.mail_short }}</a></nav>
 

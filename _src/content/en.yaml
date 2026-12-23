@@ -21,13 +21,11 @@ ui:
   dim_short: "Dim the page"
   bright_short: "Brighten the page"
   book: "Book a consult"
-  urgent: "Medical help"
   quick: "Quick access"
   quick_call: "Numbers to call"
   quick_send: "Send your message"
 nav:
   - {to: "#services", text: "Feeding help"}
-  - {to: "#urgent", text: "Medical help"}
   - {to: "#first-week", text: "First week", menu_only: true}
   - {to: "#about", text: "About"}
   - {to: "#resources", text: "Free resources"}
@@ -136,7 +134,8 @@ week:                              # pages 4, 5, 6, 7, 9, 10, 12
   less: "Call your midwife or doctor today."
   less_now: "Hard to wake, or refusing all feeds?"
   less_day1: "Hard to wake, refusing all feeds, or yellow skin or eyes on day 1?"
-  less_now_link: "Get medical help now"
+  less_now_say: "This needs a doctor now."
+  less_now_link: "See who to call"
   stains: "Also for orange-red stains in the nappy."                                   # days 3 and 4
   stains_black: "Also for orange-red stains, poo that is still black, or milk that hasn't noticeably increased."  # from day 5
   remember: "Remember"
@@ -174,8 +173,8 @@ week:                              # pages 4, 5, 6, 7, 9, 10, 12
   th: ["Day", "Wet", "Dirty", "Colour"]
 
 urgent:                            # page 12
-  title: "Medical help"
-  lead: "Don't wait for a reply from me. Not sure? Choose the more urgent one."      # ADDED
+  title: "When to call a midwife or doctor"
+  lead: "I can't give medical help. Only a midwife, doctor or other medical professional can. Not sure? Choose the more urgent one."      # ADDED
   call:
     title: "Call 112 now if your baby"
     items: ["doesn't respond or won't wake up", "has blue lips", "has trouble breathing"]      # the guide says "unresponsive"
@@ -213,8 +212,8 @@ about:
 book:
   title: "Book a consult"
   lead: "Writing to me costs nothing. I'll reply with times and the price, and then you decide."
-  warn: "Baby hard to wake, feverish, not feeding well, or too few wet nappies?"      # ADDED
-  warn_link: "Get medical help first"
+  warn: "Baby hard to wake, feverish, not feeding well, or too few wet nappies? This needs a midwife or doctor, not me."      # ADDED
+  warn_link: "See who to call"
   preview: "Your message, ready to send"
   paste: "The Instagram button copies this text. In the chat, press and hold the text field and tap Paste."
   paste_ig: "You're inside Instagram. The button copies this text and opens our chat. If it doesn't open, close this page, tap Message on my profile, then press and hold to paste."
@@ -311,7 +310,7 @@ faq:
 
 footer:
   line: "One feed, one day, one step at a time."
-  disclaimer: "The information on this site is general and does not replace medical advice, diagnosis or treatment."
+  disclaimer: "I offer breastfeeding counselling, not medical help. Medical help is provided only by midwives, doctors and other medical professionals. The information on this site is general and does not replace medical advice, diagnosis or treatment."
   channel: "WhatsApp channel: tips and updates"
   instagram: "Instagram"
   email: "Email"
