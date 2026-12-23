@@ -4,8 +4,8 @@
  "description": "Breastfeeding support with Neeraja. Home visits in Berlin, online consultations worldwide.",
  "start_url": "/",
  "display": "browser",
- "background_color": "#d7eb91",
- "theme_color": "#d7eb91",
+ "background_color": "#fbf4f1",
+ "theme_color": "#fbf4f1",
  "icons": [
   {
    "src": "/assets/img/icon-192.png",

@@ -1,6 +1,5 @@
 /* Visitor statistics without cookies: see the privacy policy, "Visitor statistics".
-   Sends only: which page, a rough source, and that something was used. Never which feeding topic was opened,
-   never who called for help, never a word of the message. Nothing about the device is read or stored.
+   Sends only: which page, a rough source, and that something was used. Nothing about the device is read or stored.
    "Do not count my visits" (privacy policy page) switches this off for good. */
 (function () {
   "use strict";
@@ -38,21 +37,18 @@
 
   var done = {}, did = function (name) { if (!done[name]) { done[name] = true; hit(name, "", true); } };      // each action once per visit to the page
   var on = function (sel, name) { document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest(sel)) did(name); }); };
-  on(".say button", "Help: opened an answer");
-  on(".chart label", "First week: tapped a day");
-  on('a[href="#contact"], a[href="#message"]', "Booking: tapped Book a consult");
-  on('[data-send="ig"]', "Booking: tapped Copy and open Instagram");
-  on('[data-send="mail"]', "Booking: tapped Send by email");
-  on("#copy-msg", "Booking: copied the message");
+  on('a[href="#contact"]', "Booking: tapped Book a consult");
+  on('[data-send="ig"]', "Booking: tapped Message me on Instagram");
+  on('[data-send="mail"]', "Booking: tapped Send an email");
+  on(".qa summary", "Questions: opened an answer");
   on('a[href$=".pdf"]', "Guide: opened");
-  on("#share", "Guide: shared");
   on('a[href*="instagram.com/the_lactation_way"]', "Link: Instagram profile");
   on('a[href*="whatsapp.com/channel"]', "Link: WhatsApp channel");
   on("[data-set-lang]", "Switched the language");
 
   /* ---- which parts are read: a part counts after two seconds on the screen, so jumping past does not ---- */
   if (!("IntersectionObserver" in window)) return;
-  var parts = { "first-week": "Read: First week", about: "Read: About Neeraja", contact: "Read: Book a consult", resources: "Read: Free resources", faq: "Read: Questions" }, wait = {};
+  var parts = { services: "Read: How I can help", about: "Read: About Neeraja", contact: "Read: Book a consult", resources: "Read: Free resources", faq: "Read: Questions" }, wait = {};
   var look = new IntersectionObserver(function (list) {
     list.forEach(function (e) {
       var id = e.target.id;

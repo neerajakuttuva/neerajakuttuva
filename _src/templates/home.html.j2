@@ -24,19 +24,19 @@
 <meta property="og:image:alt" content="{{ c.share_title }} The Lactation Way">
 <meta property="og:locale" content="{{ c.og_locale }}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#d7eb91">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#fbf4f1">
 <link rel="icon" href="{{ r }}assets/img/favicon.svg?v={{ v.icon }}" type="image/svg+xml">
 <link rel="icon" href="{{ r }}favicon.png?v={{ v.icon }}" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="{{ r }}assets/img/apple-touch-icon.png?v={{ v.icon }}">
 <link rel="manifest" href="{{ r }}site.webmanifest">
-<link rel="preload" href="{{ r }}assets/fonts/league-spartan.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ r }}assets/fonts/cormorant-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ r }}assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ r }}assets/site.css?v={{ v.css }}">
 <script type="application/ld+json">{{ jsonld }}</script>
 </head>
 <body>
 <a class="skip" href="#main">{{ c.ui.skip }}</a>
-{% include "_icons.svg.j2" %}
 
 <header class="top" id="top">
   <div class="wrap">
@@ -45,167 +45,46 @@
       <span class="brand-text"><span class="brand-name">The Lactation Way</span><span class="brand-tag">{{ c.ui.tagline }}</span></span>
     </a>
     <nav id="nav" aria-label="{{ c.ui.nav_label }}">
-      {% for n in c.nav %}<a href="{{ n.to }}"{% if n.menu_only %} class="menu-only"{% endif %}>{{ n.text }}</a>
+      {% for n in c.nav %}<a href="{{ n.to }}">{{ n.text }}</a>
       {% endfor %}<a class="btn nav-book" href="#contact">{{ c.ui.book }}</a>
-      <button class="nav-dim" type="button" data-dim aria-pressed="false"><svg aria-hidden="true"><use href="#i-moon"/></svg><span data-dim-label>{{ c.ui.dim_short }}</span></button>
     </nav>
     <div class="langs" role="group" aria-label="{{ c.ui.lang_label }}">
       {% for l in switch %}<a href="{{ l.href }}" lang="{{ l.lang }}" hreflang="{{ l.lang }}" data-set-lang="{{ l.lang }}"{% if l.lang == c.lang %} aria-current="true"{% endif %} title="{{ l.name }}">{{ l.lang|upper }}</a>
       {% endfor %}
     </div>
-    <button class="dim" type="button" data-dim aria-pressed="false" title="{{ c.ui.dim }}"><svg aria-hidden="true"><use href="#i-moon"/></svg><span class="vh">{{ c.ui.dim }}</span></button>
     <a class="btn top-book" href="#contact">{{ c.ui.book }}</a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="{{ c.ui.menu }}" data-open="{{ c.ui.menu }}" data-close="{{ c.ui.close }}"><span></span><span></span><span></span></button>
   </div>
 </header>
 
 <main id="main">
-{% macro item(i) %}{% if i is mapping %}<a href="{{ i.to }}">{{ i.text }}</a>{% else %}{{ i }}{% endif %}{% endmacro %}
-{% macro band(text) %}<a class="band" href="#urgent"><span>{{ text }} {{ c.week.less_now_say }}</span> <b>{{ c.week.less_now_link }}</b></a>{% endmacro %}
-
 <section class="hero">
   <div class="wrap">
     <div class="hero-text">
       <h1>{{ c.hero.title }}</h1>
-      <div class="intro">
-        <img class="face" src="{{ r }}assets/img/neeraja-face.webp?v={{ v.face }}" width="264" height="264" alt="{{ c.hero.face_alt }}" draggable="false" data-keep>
-        <p>{{ c.hero.intro }}</p>
-      </div>
-      <p class="where">{{ c.hero.where }}</p>
+      <p class="lead">{{ c.hero.intro }}</p>
       <p class="acts"><a class="btn big" href="#contact">{{ c.ui.book }}</a><a class="btn big line" href="#services">{{ c.hero.second }}</a></p>
-      <p class="night" hidden data-text="{{ c.hero.night }}"><span></span> <button type="button" class="link" data-dim-on>{{ c.hero.night_button }}</button></p>
     </div>
-    <svg class="art" viewBox="0 0 330 376" aria-hidden="true" focusable="false">
-      <mask id="pen" maskUnits="userSpaceOnUse" x="-10" y="-10" width="350" height="396"><g class="pen">{% for s in strokes %}<path pathLength="1" class="s{{ loop.index }}" d="{{ s.d }}"/>{% endfor %}</g></mask>
-      <defs><path id="ink" fill-rule="evenodd" d="{{ mark }}"/></defs>
-      <use class="ghost" href="#ink"/>
-      <use class="ink" href="#ink" mask="url(#pen)"/>
-    </svg>
+    <div class="moon">
+      <svg class="art" viewBox="0 0 330 376" aria-hidden="true" focusable="false">
+        <mask id="pen" maskUnits="userSpaceOnUse" x="-10" y="-10" width="350" height="396"><g class="pen">{% for s in strokes %}<path pathLength="1" class="s{{ loop.index }}" d="{{ s.d }}"/>{% endfor %}</g></mask>
+        <path mask="url(#pen)" fill-rule="evenodd" d="{{ mark }}"/>
+      </svg>
+    </div>
   </div>
 </section>
 
 <section class="help" id="services">
   <div class="wrap">
-    <div class="intro-block"><h2>{{ c.help.title }}</h2><p class="lead">{{ c.help.lead }}</p></div>
-    <div class="finder">
-      <h3 class="say ill"><a href="#urgent">{{ c.help.ill }}<svg aria-hidden="true"><use href="#i-down"/></svg></a></h3>
-      {% for t in c.help.topics %}
-      {% set alert = t.count or t.blocks|selectattr("kind", "eq", "today")|list|length > 0 %}
-      <h3 class="say"><button type="button" id="say-{{ t.id }}" aria-expanded="false" aria-controls="help-{{ t.id }}">{{ t.say }}<svg aria-hidden="true"><use href="#i-plus"/></svg></button></h3>
-      <div class="panel" id="help-{{ t.id }}" role="region" aria-labelledby="say-{{ t.id }}">
-        {% if t.count %}<div class="triage count">
-          <div class="tri">
-            <h4>{{ c.help.count.title }}</h4>
-            <p>{{ c.help.count.lead }}</p>
-            <table class="wets"><thead><tr><th scope="row">{{ c.help.count.day }}</th>{% for n in range(1, 5) %}<th scope="col">{{ n }}</th>{% endfor %}<th scope="col">{{ c.help.count.from.replace("{n}", "5") }}</th></tr></thead>
-            <tbody><tr><th scope="row">{{ c.help.count.wet }}</th>{% for w in nappies[:5] %}<td>{{ w.wet }}</td>{% endfor %}</tr></tbody></table>
-            <p>{{ t.count }} <strong>{{ t.count_call or c.week.less }}</strong></p>
-            <p class="who"><a href="#urgent-today">{{ c.help.who_today }}</a></p>
-          </div>
-          {{ band(c.week.less_now) }}
-        </div>
-        {% endif %}
-        <div class="blocks">
-        {% for b in t.blocks %}<div class="block k-{{ b.kind }}">
-          <h4>{{ c.help.labels[b.kind] }}</h4>
-          {% if b.text %}<p>{{ b.text }}</p>{% endif %}
-          {% if b.steps %}<ol>{% for i in b.steps %}<li>{{ i }}</li>{% endfor %}</ol>{% endif %}
-          {% if b.get('items') %}<ul>{% for i in b['items'] %}<li>{{ item(i) }}</li>{% endfor %}</ul>{% endif %}
-          {% if b.rows %}<dl>{% for k, x in b.rows %}<div><dt>{{ k }}</dt><dd>{{ x }}</dd></div>{% endfor %}</dl>{% endif %}
-          {% if b.quotes %}{% for q in b.quotes %}<p class="hear">{{ c.quote_open }}{{ q }}{{ c.quote_close }}</p>{% endfor %}{% endif %}
-          {% if b.kind == "today" %}<p class="who"><a href="#urgent-today">{{ c.help.who_today }}</a></p>{% endif %}
-        </div>
-        {% endfor %}</div>
-        <p class="panel-acts"><a class="btn{% if alert %} line{% endif %}" href="#message" data-topic="{{ t.id }}">{{ t.cta or c.help.cta }}</a>{% if t.week_link %}<a class="link" href="#first-week">{{ t.week_link }}</a>{% endif %}</p>
-      </div>
-      {% endfor %}
-    </div>
-    <div class="help-foot">
-      <p>{{ c.help.other }} <a class="link" href="#message" data-topic="pump">{{ c.help.other_link }}</a></p>
-      <p class="fine">{{ c.help.scope }}</p>
-    </div>
+    <h2>{{ c.help.title }}</h2>
+    <ul class="tiles">{% for i in c.help['items'] %}<li><h3>{{ i.title }}</h3><p>{{ i.text }}</p></li>{% endfor %}</ul>
   </div>
 </section>
 
-<section class="urgent" id="urgent">
+<section class="how" id="how">
   <div class="wrap">
-    <div class="intro-block"><h2>{{ c.urgent.title }}</h2><p class="lead">{{ c.urgent.lead }}</p></div>
-    <div class="levels">
-      <div class="level call">
-        <h3>{{ c.urgent.call.title }}</h3>
-        <ul>{% for i in c.urgent.call['items'] %}<li>{{ item(i) }}</li>{% endfor %}</ul>
-        <a class="btn dial" href="tel:112"><svg aria-hidden="true"><use href="#i-phone"/></svg>{{ c.urgent.call.button }}</a>
-        <p>{{ c.urgent.call.note }}</p>
-      </div>
-      <div class="level go">
-        <h3>{{ c.urgent.go.title }}</h3>
-        <ul>{% for i in c.urgent.go['items'] %}<li>{{ item(i) }}</li>{% endfor %}</ul>
-        {% if c.urgent.go.where %}<p>{{ c.urgent.go.where }}</p>
-        {% endif %}<p class="alone">{{ c.urgent.go.note }} <a href="tel:112">{{ c.urgent.call.button }}</a></p>
-      </div>
-      <div class="level today" id="urgent-today">
-        <h3>{{ c.urgent.today.title }}</h3>
-        <p class="closed">{{ c.urgent.today.closed }}</p>
-        <a class="btn dial" href="tel:116117"><svg aria-hidden="true"><use href="#i-phone"/></svg>{{ c.urgent.today.button }}</a>
-        <p>{{ c.urgent.today.note }}</p>
-        <h4>{{ c.urgent.today.when }}</h4>
-        <ul>{% for i in c.urgent.today['items'] %}<li>{{ item(i) }}</li>{% endfor %}</ul>
-      </div>
-      <p class="jaundice">{{ c.urgent.jaundice }}</p>
-    </div>
-  </div>
-</section>
-
-<section class="week" id="first-week">
-  <div class="wrap">
-    <div class="intro-block"><h2>{{ c.week.title }}</h2><p class="lead">{{ c.week.lead }}</p></div>
-    <fieldset class="chart">
-      <legend class="vh">{{ c.week.days_label }}</legend>
-      {% for d in c.week.days %}{% set n = loop.index %}{% set w = nappies[n-1] %}
-      <input class="vh" type="radio" name="day" id="day-{{ n }}" value="{{ n }}"{% if n == 1 %} checked{% endif %}>
-      <label for="day-{{ n }}" class="poo-{{ w.poo }}">
-        <span class="stack" aria-hidden="true">{% for i in range(w.wet) %}<svg class="nappy wet"><use href="#nappy-wet"/></svg>{% endfor %}{% for i in range(w.dirty) %}<svg class="nappy dirty"><use href="#nappy-dirty"/></svg>{% endfor %}</span>
-        <span class="num" aria-hidden="true">{{ n }}</span>
-        <span class="vh">{{ c.week.day }} {{ n }}: {{ count(c.week.wet_line, w.wet) }}, {{ count(c.week.dirty_line, w.dirty) }}</span>
-      </label>
-      {% endfor %}
-      <div class="key" aria-hidden="true"><span><svg class="nappy"><use href="#nappy-wet"/></svg>{{ c.week.wet }}</span><span class="poo-yellow"><svg class="nappy"><use href="#nappy-dirty"/></svg>{{ c.week.dirty }}</span></div>
-      <div class="day-panels" aria-live="polite">
-        {% for d in c.week.days %}{% set n = loop.index %}{% set w = nappies[n-1] %}
-        <div class="day-panel poo-{{ w.poo }}" data-day="{{ n }}">
-          <div class="day-side">
-            <p class="day-no"><span>{{ c.week.day }} </span>{{ n }}</p>
-            <div class="day-facts">
-              <p>{{ count(c.week.wet_line, w.wet) }}</p>
-              <p>{{ count(c.week.dirty_line, w.dirty) }}, <span class="swatch" aria-hidden="true"></span>{{ c.week.poo[w.poo] }}</p>
-            </div>
-            <p class="day-nappies" aria-hidden="true">{% for i in range(w.wet) %}<svg class="nappy"><use href="#nappy-wet"/></svg>{% endfor %}{% for i in range(w.dirty) %}<svg class="nappy"><use href="#nappy-dirty"/></svg>{% endfor %}</p>
-            <div class="triage less">
-              <div class="tri">
-                <h3>{{ c.week.less_title }}</h3>
-                <p><strong>{{ c.week.less }}</strong>{% if n >= 5 %} {{ c.week.stains_black }}{% elif n >= 3 %} {{ c.week.stains }}{% endif %}</p>
-                <p class="who"><a href="#urgent-today">{{ c.help.who_today }}</a></p>
-              </div>
-              {{ band(c.week.less_day1 if n == 1 else c.week.less_now) }}
-            </div>
-          </div>
-          <details class="fold day-text">
-            <summary><h3>{{ d.title }}</h3><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
-            <p>{{ d.text }}</p>
-            <ul>{% for i in d['items'] %}<li>{{ i }}</li>{% endfor %}</ul>
-            <p class="remember"><strong>{{ c.week.remember }}.</strong> {{ d.remember }}</p>
-          </details>
-        </div>
-        {% endfor %}
-      </div>
-    </fieldset>
-    <div class="week-foot">
-      <p class="source">{{ c.week.source }}</p>
-      <details><summary>{{ c.week.table }}</summary>
-        <div class="scroll" tabindex="0" role="region" aria-label="{{ c.week.table }}"><table><thead><tr>{% for h in c.week.th %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
-        <tbody>{% for w in nappies %}<tr><th scope="row">{{ c.week.day }} {{ loop.index }}</th><td>{{ w.wet }}+</td><td>{{ w.dirty }}+</td><td>{{ c.week.poo[w.poo] }}</td></tr>{% endfor %}</tbody></table></div>
-      </details>
-    </div>
+    <h2>{{ c.how.title }}</h2>
+    <ol class="steps">{% for i in c.how.steps %}<li><h3>{{ i.title }}</h3><p>{{ i.text }}</p></li>{% endfor %}</ol>
   </div>
 </section>
 
@@ -213,16 +92,9 @@
   <div class="wrap">
     <img class="portrait" src="{{ r }}assets/img/neeraja.webp?v={{ v.portrait }}" width="609" height="720" alt="{{ c.about.photo_alt }}" loading="lazy" draggable="false" data-keep>
     <div class="about-text">
-      <div class="letter">
-        <h2>{{ c.about.title }}</h2>
-        {% for p in c.about.letter %}<p>{{ p }}</p>
-        {% endfor %}<p class="bye">{{ c.about.bye }}<b>{{ c.about.sign }}</b></p>
-      </div>
-      <div class="cert" id="certification">
-        <h3>{{ c.about.cert_title }}</h3>
-        <p>{{ c.about.cert_text }}</p>
-        <p>{{ c.about.limits }}</p>
-      </div>
+      <h2>{{ c.about.title }}</h2>
+      {% for p in c.about.letter %}<p>{{ p }}</p>
+      {% endfor %}<div class="cert" id="certification"><h3>{{ c.about.cert_title }}</h3><p>{{ c.about.cert_text }}</p></div>
     </div>
   </div>
 </section>
@@ -234,58 +106,15 @@
   </div>
 </section>
 {% endif %}
-<section class="book" id="contact">
-  <div class="wrap">
-    <div class="intro-block"><h2>{{ c.book.title }}</h2><p class="lead">{{ c.book.lead }}</p>{% if c.book.lang_note %}<p class="lang-note">{{ c.book.lang_note }}</p>{% endif %}</div>
-    <a class="warn" href="#urgent"><span>{{ c.book.warn }}</span> <b>{{ c.book.warn_link }}</b></a>
-    <div class="composer">
-      <div class="message" id="message">
-        <label for="msg">{{ c.book.preview }}</label>
-        <textarea id="msg" class="bubble" rows="3" autocomplete="off" aria-describedby="paste">{{ c.book.message.hello }}
-{{ c.book.message.ask }}</textarea>
-        <p class="fine" id="paste"><span class="not-in-ig">{{ c.book.paste }}</span><span class="in-ig">{{ c.book.paste_ig }}</span></p>
-      </div>
-      <form class="ask" autocomplete="off">
-        <h3>{{ c.book.add }}</h3>
-        {% macro chips(name, legend, opts, one) %}<fieldset class="q-{{ name }}"><legend>{{ legend }}</legend><div class="chips"{% if one %} data-one{% endif %}>{% for k, v in opts.items() %}<input class="vh" type="checkbox" name="{{ name }}" id="{{ name }}-{{ k }}" value="{{ k }}"><label for="{{ name }}-{{ k }}">{{ v }}</label>{% endfor %}</div></fieldset>{% endmacro %}
-        {{ chips("topic", c.book.q_topic, c.book.topics, false) }}
-        <details class="fold more">
-          <summary>{{ c.book.more }}<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
-          {{ chips("age", c.book.q_age, c.book.ages, true) }}
-          {{ chips("place", c.book.q_place, c.book.places, true) }}
-          {{ chips("lang", c.book.q_lang, c.book.langs, true) }}
-        </details>
-      </form>
-      <div class="send">
-        <p class="send-acts">
-          <a class="btn big" id="send-ig" href="https://ig.me/m/the_lactation_way" target="_blank" rel="noopener" data-send="ig">{{ c.book.send_ig }}</a>
-          <a class="btn big line" id="send-mail" href="mailto:{{ email }}?subject={{ c.book.message.subject|urlencode }}" data-send="mail">{{ c.book.send_mail }}</a>
-        </p>
-        <p class="status" role="status"></p>
-        <p class="stuck">{{ c.book.stuck }} <button class="link" type="button" id="copy-msg">{{ c.book.copy_only }}</button></p>
-        <p class="fine">{{ c.book.privacy }}</p>
-      </div>
-    </div>
-    <details class="fold next" id="how">
-      <summary><h3>{{ c.book.next_title }}</h3><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
-      <ol>{% for s in c.book.next %}<li><h4>{{ s.title }}</h4><p>{{ s.text }}</p></li>{% endfor %}</ol>
-    </details>
-  </div>
-</section>
-
 <section class="resources" id="resources">
   <div class="wrap">
-    <a class="pages" href="{{ r }}guides/first-7-days-of-breastfeeding.pdf" target="_blank" rel="noopener" aria-label="{{ c.resources.button }}">
-      <img src="{{ r }}assets/img/guide-page-10.webp?v={{ v.guide }}" width="480" height="678" alt="{{ c.resources.page_alts[1] }}" loading="lazy">
-      <img src="{{ r }}assets/img/guide-page-5.webp?v={{ v.guide }}" width="480" height="678" alt="{{ c.resources.page_alts[0] }}" loading="lazy">
-      <img src="{{ r }}assets/img/guide-page-1.webp?v={{ v.guide }}" width="480" height="678" alt="{{ c.resources.cover_alt }}" loading="lazy">
-    </a>
+    <img class="cover" src="{{ r }}assets/img/guide-page-1.webp?v={{ v.guide }}" width="480" height="678" alt="{{ c.resources.cover_alt }}" loading="lazy">
     <div class="res-text">
       <h2>{{ c.resources.title }}</h2>
       <h3>{{ c.resources.item_title }}</h3>
       <p>{{ c.resources.text }}</p>
-      <p class="acts"><a class="btn big" href="{{ r }}guides/first-7-days-of-breastfeeding.pdf" target="_blank" rel="noopener">{{ c.resources.button }}</a><button class="btn big line" type="button" id="share" data-url="{{ site }}guides/first-7-days-of-breastfeeding.pdf" data-title="{{ c.resources.item_title }}" data-done="{{ c.resources.shared }}">{{ c.resources.share }}</button></p>
-      <p class="fine">{{ c.resources.meta }}<span class="in-ig"> {{ c.resources.in_app }}</span></p>
+      <p class="acts"><a class="btn big" href="{{ r }}guides/first-7-days-of-breastfeeding.pdf" target="_blank" rel="noopener">{{ c.resources.button }}</a></p>
+      <p class="fine">{{ c.resources.meta }}</p>
     </div>
   </div>
 </section>
@@ -293,21 +122,30 @@
 <section class="faq" id="faq">
   <div class="wrap">
     <h2>{{ c.faq.title }}</h2>
-    <div class="qa">{% for i in c.faq['items'] %}<details><summary><h3>{{ i.q }}</h3><svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>{{ i.a }}</p></details>
+    <div class="qa">{% for i in c.faq['items'] %}<details><summary><h3>{{ i.q }}</h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary><p>{{ i.a }}</p></details>
     {% endfor %}</div>
-    <p class="acts"><a class="btn big" href="#contact">{{ c.ui.book }}</a></p>
+  </div>
+</section>
+
+<section class="book" id="contact">
+  <div class="wrap">
+    <h2>{{ c.book.title }}</h2>
+    <p class="lead">{{ c.book.lead }}</p>
+    {% if c.book.lang_note %}<p class="lang-note">{{ c.book.lang_note }}</p>{% endif %}
+    <p class="acts"><a class="btn big" href="https://ig.me/m/the_lactation_way" target="_blank" rel="noopener" data-send="ig">{{ c.book.send_ig }}</a><a class="btn big line" href="mailto:{{ email }}?subject={{ c.book.subject|urlencode }}" data-send="mail">{{ c.book.send_mail }}</a></p>
+    <p class="or">{{ c.book.or }} <a class="sel" href="https://www.instagram.com/the_lactation_way/" target="_blank" rel="noopener">{{ handle }}</a> <span class="sel">{{ email }}</span></p>
+    <div class="care"><h3>{{ c.book.care_title }}</h3><p>{{ c.book.care }}</p></div>
   </div>
 </section>
 </main>
 
 <footer class="foot">
   <div class="wrap">
-    <p class="motto">{{ c.footer.line }}</p>
     <img class="logo" src="{{ r }}assets/img/logo.webp?v={{ v.logo }}" width="400" height="400" alt="{{ c.footer.logo_alt }}" loading="lazy">
     <ul class="foot-links">
       <li><a href="https://www.instagram.com/the_lactation_way/" target="_blank" rel="noopener">{{ c.footer.instagram }}</a></li>
-      <li><a href="mailto:{{ email }}" aria-label="{{ c.footer.email }}: {{ email }}">{{ email }}</a></li>
       <li><a href="https://whatsapp.com/channel/0029Vb6eatNJpe8ou2FiK43g" target="_blank" rel="noopener">{{ c.footer.channel }}</a></li>
+      <li><a href="mailto:{{ email }}">{{ c.footer.email }}</a></li>
       <li><a href="{{ r }}impressum.html#{{ legal_lang }}">{{ c.footer.imprint }}</a></li>
       <li><a href="{{ r }}datenschutz.html#{{ legal_lang }}">{{ c.footer.privacy }}</a></li>
     </ul>
@@ -316,11 +154,8 @@
   </div>
 </footer>
 
-<nav class="thumb-bar" id="bar-book" aria-label="{{ c.ui.quick }}" hidden><a class="btn go-book" href="#contact">{{ c.ui.book }}</a></nav>
-<nav class="thumb-bar" id="bar-call" aria-label="{{ c.ui.quick_call }}" hidden><a class="btn" href="tel:112">{{ c.urgent.call.button }}</a><a class="btn line" href="tel:116117">{{ c.urgent.today.button }}</a></nav>
-<nav class="thumb-bar" id="bar-send" aria-label="{{ c.ui.quick_send }}" hidden><p class="status" aria-hidden="true"></p><a class="btn" href="https://ig.me/m/the_lactation_way" target="_blank" rel="noopener" data-send="ig">{{ c.book.send_ig }}</a><a class="btn line" href="mailto:{{ email }}" data-send="mail" aria-label="{{ c.book.send_mail }}">{{ c.book.mail_short }}</a></nav>
+<nav class="thumb-bar" id="bar-book" aria-label="{{ c.ui.quick }}" hidden><a class="btn" href="#contact">{{ c.ui.book }}</a></nav>
 
-<script type="application/json" id="i18n">{{ jsdata }}</script>
 <script src="{{ r }}assets/site.js?v={{ v.js }}" defer></script>
 <script src="{{ r }}assets/count.js?v={{ v.count }}" defer data-to="{{ stats }}/count" data-host="{{ host }}" data-page="/{{ c.path }}"></script>
 </body>

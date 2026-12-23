@@ -25,11 +25,6 @@ PUBLIC = ["en", "de"]            # languages that are linked and shown to search
 DRAFTS = ["ta"]                  # built if the file exists, but unlinked and hidden from search engines
 QUOTES = {"en": "“”", "de": "„“", "ta": "“”"}
 
-# Neeraja's nappy table (guide, page 10): at least this many in 24 hours
-NAPPIES = [dict(wet=w, dirty=d, poo=p) for w, d, p in [
-    (1, 1, "dark"), (2, 1, "dark"), (3, 2, "green"), (4, 2, "green"), (6, 2, "yellow"), (6, 2, "yellow"), (6, 2, "yellow")]]
-assert len({n["wet"] for n in NAPPIES[4:]}) == 1, "the short table in the answers says one number for day 5 and later"
-
 ap = argparse.ArgumentParser()
 ap.add_argument("--out", default=str(ROOT))
 ap.add_argument("--preview", action="store_true")
@@ -62,16 +57,7 @@ def typeset(v, lang):
 
 def load(lang):
     c = typeset(yaml.safe_load((SRC / "content" / f"{lang}.yaml").read_text("utf-8")), lang)
-    c["quote_open"], c["quote_close"] = QUOTES[lang]
-    c["hero"]["intro"] = Markup(c["hero"]["intro"])
-    c["week"]["source"] = Markup(c["week"]["source"])
-    c["book"]["stuck"] = Markup(c["book"]["stuck"].replace("{handle}", f'<b class="sel">{HANDLE}</b>').replace("{email}", f'<b class="sel">{EMAIL}</b>'))
-    c["urgent"]["jaundice"] = Markup(c["urgent"]["jaundice"])
     return c
-
-
-def count(line, n):
-    return line[0] if n == 1 else line[1].replace("{n}", str(n))
 
 
 def script_json(obj):
@@ -79,10 +65,7 @@ def script_json(obj):
 
 
 def boot(root_page):
-    # if the page's script never arrives, everything opens after a few seconds
-    js = ("(function(d,e,t,l){e.className='js';setTimeout(function(){if(!/ready/.test(e.className))e.className=''},6000);"
-          "try{t=localStorage.getItem('tlw-theme');l=localStorage.getItem('tlw-lang')}catch(x){}"
-          "if(t)e.setAttribute('data-theme',t);")
+    js = ("(function(d,e,l){e.className='js';try{l=localStorage.getItem('tlw-lang')}catch(x){}")
     if root_page and not args.preview:
         # German browsers see the German page first, unless the visitor chose English
         # (and nobody is forwarded after pressing "back")
@@ -125,8 +108,8 @@ def path_of(svg):
     return Markup(re.search(r' d="([^"]+)"', (ROOT / "assets/img" / svg).read_text()).group(1))
 
 
-V = dict(css=stamp("assets/site.css"), js=stamp("assets/site.js"), count=stamp("assets/count.js"), icon=stamp("assets/img/favicon.svg"), face=stamp("assets/img/neeraja-face.webp"),
-         portrait=stamp("assets/img/neeraja.webp"), logo=stamp("assets/img/logo.webp"), guide=stamp("assets/img/guide-page-1.webp", "assets/img/guide-page-5.webp", "assets/img/guide-page-10.webp"))
+V = dict(css=stamp("assets/site.css"), js=stamp("assets/site.js"), count=stamp("assets/count.js"), icon=stamp("assets/img/favicon.svg"), 
+         portrait=stamp("assets/img/neeraja.webp"), logo=stamp("assets/img/logo.webp"), guide=stamp("assets/img/guide-page-1.webp"))
 langs = {l: load(l) for l in PUBLIC + DRAFTS if (SRC / "content" / f"{l}.yaml").exists()}
 strokes = json.loads((SRC / "strokes.json").read_text())
 
@@ -155,8 +138,7 @@ for code, c in langs.items():
         public_langs=[dict(lang=l, path=langs[l]["path"]) for l in PUBLIC],
         switch=[dict(lang=l, name=langs[l]["name"], href=link(c["path"], langs[l]["path"])) for l in shown],
         share_lang="de" if code == "de" else "en", legal_lang="de" if code == "de" else "en", jsonld=script_json(structured_data(c)),
-        jsdata=script_json(dict(message=c["book"]["message"], copied=c["book"]["copied"], copy_failed=c["book"]["copy_failed"], mail_hint=c["book"]["mail_hint"].replace("{email}", EMAIL), mail_copied=c["book"]["mail_copied"].replace("{email}", EMAIL), added=c["book"]["added"], removed=c["book"]["removed"], empty=c["book"]["empty"], dim=c["ui"]["dim_short"], bright=c["ui"]["bright_short"])),
-        nappies=NAPPIES, count=count, mark=path_of("mark.svg"), mark_bold=path_of("mark-bold.svg"), strokes=strokes)
+        handle=HANDLE, mark=path_of("mark.svg"), mark_bold=path_of("mark-bold.svg"), strokes=strokes)
     write(c["path"] + "index.html", html)
 
 PLAIN_BOOT = boot(False).replace("})(document,document.documentElement)",
@@ -185,7 +167,7 @@ urls = "".join(f'\n  <url>\n    <loc>{SITE}{langs[l]["path"]}</loc>\n    <lastmo
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
       + urls + f"\n  <url>\n    <loc>{SITE}guides/first-7-days-of-breastfeeding.pdf</loc>\n    <lastmod>{today}</lastmod>\n  </url>\n</urlset>\n")
 write("site.webmanifest", json.dumps({"name": "The Lactation Way", "short_name": "Lactation Way", "description": langs["en"]["share_text"], "start_url": "/", "display": "browser",
-      "background_color": "#d7eb91", "theme_color": "#d7eb91", "icons": [
+      "background_color": "#fbf4f1", "theme_color": "#fbf4f1", "icons": [
           {"src": "/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png"},
           {"src": "/assets/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}, indent=1) + "\n")
 

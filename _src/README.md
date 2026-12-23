@@ -30,23 +30,16 @@ voices:
 
 Only publish words that the parent has agreed to in writing.
 
-## Change the nappy numbers
+## Rules for the words
 
-They are in `NAPPIES` in `build.py` and come from page 10 of the guide. Change the guide and the website together.
-
-## Safety rules
-
-- Plum means immediately, lilac means today. These are the colours of the guide.
-- Neeraja does not offer medical help, and nothing on the page may look as if she did: no "Medical help" in the menu or on a button. The page only says when to call a midwife, a doctor or 112.
-- A danger sign never leads only to a booking. Its box links to the medical section.
-- On a phone, what a tap promises is on the screen right after the tap. The warning comes before the reassurance.
-- The same sign gets the same answer everywhere on the page.
-- Lines marked ADDED in `content/en.yaml` (ERGÄNZT in German) are not in the guide. Neeraja has to agree to them.
+- Keep it short. One idea per sentence, two sentences per point at most.
+- Neeraja does not offer medical help, and nothing on the page may look as if she did. The page only says to call a midwife or doctor, and 112 in an emergency.
+- Feeding advice belongs in the guide (`../guides/`), not on the page.
+- The fuller version with feeding help by situation and the nappy chart is in the history: `git show 4a038fc`.
 
 ## Privacy rules of this site
 
 - No cookies, no third-party files. The security policy in each page blocks them.
-- Visits are counted by `assets/count.js` with GoatCounter (address in `STATS` in `build.py`). It never sends the feeding topic, a tap on an emergency number or the message: that would be health data. Every new event has to fit section 7 of the privacy policy.
+- Visits are counted by `assets/count.js` with GoatCounter (address in `STATS` in `build.py`). Never count anything that says something about health. Every new event has to fit section 6 of the privacy policy.
 - To see which post or profile brought someone, share links like `thelactationway.com/?from=instagram`.
-- The message helper runs only in the visitor's browser. The draft stays in the open tab (sessionStorage). If that ever changes, update the privacy policy first.
 - Photos carry the watermark. Never commit the original photo or the certificate.
