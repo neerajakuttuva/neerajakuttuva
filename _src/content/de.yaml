@@ -76,7 +76,6 @@ book:
   lang_note: "Die Beratung ist auf Englisch, Tamil oder Sourashtra. Schreiben kannst du mir auf Deutsch."
   q_topic: "Was ist los?"
   topics: {pain: "Schmerzen", latch: "Anlegen", supply: "Milchmenge", cluster: "Ständiges Stillen", pump: "Abpumpen oder Flasche", check: "Läuft alles gut?", pregnant: "Ich bin schwanger", partner: "Für meine Partnerin"}
-  more: "Alter und Ort ergänzen"
   q_age: "Wie alt ist dein Baby?"
   ages: {w1: "Erste Woche", w2: "Zweite Woche", w6: "2 bis 6 Wochen", m6: "6 Wochen bis 6 Monate", older: "Älter"}
   q_place: "Wo sollen wir uns treffen?"

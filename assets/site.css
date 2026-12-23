@@ -147,15 +147,12 @@ details[open] summary svg { transform: rotate(180deg); }
 html:not(.js) .ask { display: none; }
 fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
 legend, .message > label { display: block; padding: 0; margin-bottom: 12px; color: var(--head); font: 500 1.4375rem/1.2 var(--display); }
+.ask fieldset + fieldset { margin-top: 24px; }
 .chips { display: flex; flex-wrap: wrap; gap: 9px; }
 .chips label { display: inline-flex; align-items: center; min-height: 46px; padding: 8px 18px; border: 1.5px solid transparent; border-radius: 999px; background: var(--white); line-height: 1.25; cursor: pointer; transition: background .2s, color .2s; }
 .chips input:checked + label { background: var(--rose); color: #fff; font-weight: 600; }
 .chips input:focus-visible + label { outline: 3px solid var(--rose); outline-offset: 3px; }
 @media (hover: hover) { .chips label:hover { border-color: var(--rose); } }
-.more { margin-top: 12px; }
-.more summary { min-height: 48px; justify-content: flex-start; gap: 10px; font-weight: 600; color: var(--rose-deep); }
-.more fieldset { margin-top: 12px; }
-.more fieldset + fieldset { margin-top: 22px; }
 .bubble { display: block; width: 100%; min-height: 6.2em; padding: 18px 22px; border: 1.5px solid var(--line); border-radius: 22px 22px 22px 6px; background: var(--white); color: var(--ink); font: 400 1.0625rem/1.6 var(--body); resize: none; }
 .bubble:focus { outline: 3px solid var(--rose); outline-offset: 2px; }
 .status { margin-top: 12px; font-weight: 600; color: var(--head); }

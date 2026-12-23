@@ -136,11 +136,8 @@
       <form class="ask" autocomplete="off">
         {% macro chips(name, legend, opts, one) %}<fieldset class="q-{{ name }}"><legend>{{ legend }}</legend><div class="chips"{% if one %} data-one{% endif %}>{% for k, v in opts.items() %}<input class="vh" type="checkbox" name="{{ name }}" id="{{ name }}-{{ k }}" value="{{ k }}"><label for="{{ name }}-{{ k }}">{{ v }}</label>{% endfor %}</div></fieldset>{% endmacro %}
         {{ chips("topic", c.book.q_topic, c.book.topics, false) }}
-        <details class="more">
-          <summary>{{ c.book.more }}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
-          {{ chips("age", c.book.q_age, c.book.ages, true) }}
-          {{ chips("place", c.book.q_place, c.book.places, true) }}
-        </details>
+        {{ chips("age", c.book.q_age, c.book.ages, true) }}
+        {{ chips("place", c.book.q_place, c.book.places, true) }}
       </form>
       <div class="message" id="message">
         <label for="msg">{{ c.book.preview }}</label>
