@@ -33,6 +33,7 @@
     try { from = new URL(document.referrer).hostname; } catch (e) { from = ""; }
     if (from === location.hostname) from = "";
   }
+  if (from.indexOf(".") > 0) from = "https://" + from;      // a website, so all of Google's addresses end up under "Google"
   hit(page, page === "/de/" ? "Home page, German" : "Home page, English");
 
   var done = {}, did = function (name) { if (!done[name]) { done[name] = true; hit(name, "", true); } };      // each action once per visit to the page
