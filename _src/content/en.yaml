@@ -68,20 +68,70 @@ faq:
     - {q: "What does a consultation cost?", a: "It depends on the type of session and whether it is a home visit or online. Write to me and I'll share my current prices before you book."}
     - {q: "How long is a session?", a: "A first consultation usually takes 60 to 90 minutes. Follow-ups are shorter."}
     - {q: "How do online consultations work?", a: "We meet on a video call at a time that suits you. You feed your baby as usual, and we go through your questions together."}
-    - {q: "Do you offer medical help?", a: "No. Medical help is provided only by midwives, doctors and other medical professionals. I don't diagnose, treat or prescribe."}
+    - {q: "Do you offer medical help?", a: "No. I offer breastfeeding counselling and education. Medical help is provided only by midwives, doctors and other medical professionals. I don't diagnose, treat or prescribe."}
 
 book:
   title: "Book a consult"
-  lead: "Tell me how old your baby is and what's on your mind. I'll reply with times and the price."
-  send_ig: "Message me on Instagram"
-  send_mail: "Send an email"
-  subject: "Booking a consult"
+  lead: "Tap what fits, and your message writes itself. I'll reply with times and the price."
+  q_topic: "What's going on?"
+  topics: {pain: "Pain", latch: "Latching", supply: "Milk supply", cluster: "Constant feeding", pump: "Pumping or bottles", check: "Is it going well?", pregnant: "I'm pregnant", partner: "I'm the partner"}
+  more: "Add age and place"
+  q_age: "How old is your baby?"
+  ages: {w1: "First week", w2: "Second week", w6: "2 to 6 weeks", m6: "6 weeks to 6 months", older: "Older"}
+  q_place: "Where should we meet?"
+  places: {home: "At home in Berlin", online: "Online"}
+  preview: "Your message"
+  paste: "The button copies this text. In the chat, press and hold, then tap Paste."
+  send_ig: "Copy and open Instagram"
+  send_mail: "Send by email"
+  copied: "Copied. In the chat with me, press and hold the text field and tap Paste."
+  added: "Added: {text}"
+  removed: "Removed: {text}"
+  empty: "Your message is empty. Type something or tap a detail."
+  copy_failed: "Copying didn't work here. The text is marked: tap Copy, then open Instagram."
+  mail_hint: "If no email app opens, copy the message and write to {email}."
+  mail_copied: "Your message is copied too. If no email app opens, write to {email} and paste it."
   or: "Or find me here:"
   care_title: "Worried about your baby's health, or your own?"
   care: "Please call your midwife or doctor. I can't give medical help. In an emergency, call 112."
+  message:
+    subject: "Booking a consult"
+    hello: "Hi Neeraja, I'd like to book a consult."
+    ask: "When would you have time?"
+    me:
+      pain: "It hurts when I feed."
+      latch: "My baby has trouble latching."
+      supply: "I'm worried I don't have enough milk."
+      cluster: "My baby wants to feed all the time."
+      pump: "I'd like help with pumping or bottles."
+      check: "I'd like to know if feeding is going well."
+      pregnant: "I'm pregnant and want to prepare for breastfeeding."
+      w1: "My baby is less than a week old."
+      w2: "My baby is 1 to 2 weeks old."
+      w6: "My baby is 2 to 6 weeks old."
+      m6: "My baby is between 6 weeks and 6 months old."
+      older: "My baby is over 6 months old."
+      home: "A home visit in Berlin would be great."
+      online: "Online works well for me."
+    partner:
+      partner: "I'm writing for my partner."
+      pain: "It hurts when she feeds."
+      latch: "Our baby has trouble latching."
+      supply: "She's worried she doesn't have enough milk."
+      cluster: "Our baby wants to feed all the time."
+      pump: "She'd like help with pumping or bottles."
+      check: "We'd like to know if feeding is going well."
+      pregnant: "She's pregnant and we want to prepare for breastfeeding."
+      w1: "Our baby is less than a week old."
+      w2: "Our baby is 1 to 2 weeks old."
+      w6: "Our baby is 2 to 6 weeks old."
+      m6: "Our baby is between 6 weeks and 6 months old."
+      older: "Our baby is over 6 months old."
+      home: "A home visit in Berlin would be great."
+      online: "Online works well for us."
 
 footer:
-  disclaimer: "I offer breastfeeding counselling, not medical help. The information on this site is general and does not replace medical advice."
+  disclaimer: "I offer breastfeeding counselling and education, not medical help. The information on this site is general and does not replace medical advice."
   channel: "WhatsApp channel"
   instagram: "Instagram"
   email: "Email"

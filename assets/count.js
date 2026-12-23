@@ -38,8 +38,9 @@
   var done = {}, did = function (name) { if (!done[name]) { done[name] = true; hit(name, "", true); } };      // each action once per visit to the page
   var on = function (sel, name) { document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest(sel)) did(name); }); };
   on('a[href="#contact"]', "Booking: tapped Book a consult");
-  on('[data-send="ig"]', "Booking: tapped Message me on Instagram");
-  on('[data-send="mail"]', "Booking: tapped Send an email");
+  on('[data-send="ig"]', "Booking: tapped Copy and open Instagram");
+  on('[data-send="mail"]', "Booking: tapped Send by email");
+  on(".ask label", "Booking: built a message");      // never which topic: that would be health data
   on(".qa summary", "Questions: opened an answer");
   on('a[href$=".pdf"]', "Guide: opened");
   on('a[href*="instagram.com/the_lactation_way"]', "Link: Instagram profile");

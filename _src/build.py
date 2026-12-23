@@ -138,6 +138,7 @@ for code, c in langs.items():
         public_langs=[dict(lang=l, path=langs[l]["path"]) for l in PUBLIC],
         switch=[dict(lang=l, name=langs[l]["name"], href=link(c["path"], langs[l]["path"])) for l in shown],
         share_lang="de" if code == "de" else "en", legal_lang="de" if code == "de" else "en", jsonld=script_json(structured_data(c)),
+        jsdata=script_json({"message": c["book"]["message"], **{k: c["book"][k].replace("{email}", EMAIL) for k in ("copied", "copy_failed", "mail_hint", "mail_copied", "added", "removed", "empty")}}),
         handle=HANDLE, mark=path_of("mark.svg"), mark_bold=path_of("mark-bold.svg"), strokes=strokes)
     write(c["path"] + "index.html", html)
 

@@ -132,7 +132,25 @@
     <h2>{{ c.book.title }}</h2>
     <p class="lead">{{ c.book.lead }}</p>
     {% if c.book.lang_note %}<p class="lang-note">{{ c.book.lang_note }}</p>{% endif %}
-    <p class="acts"><a class="btn big" href="https://ig.me/m/the_lactation_way" target="_blank" rel="noopener" data-send="ig">{{ c.book.send_ig }}</a><a class="btn big line" href="mailto:{{ email }}?subject={{ c.book.subject|urlencode }}" data-send="mail">{{ c.book.send_mail }}</a></p>
+    <div class="composer">
+      <form class="ask" autocomplete="off">
+        {% macro chips(name, legend, opts, one) %}<fieldset class="q-{{ name }}"><legend>{{ legend }}</legend><div class="chips"{% if one %} data-one{% endif %}>{% for k, v in opts.items() %}<input class="vh" type="checkbox" name="{{ name }}" id="{{ name }}-{{ k }}" value="{{ k }}"><label for="{{ name }}-{{ k }}">{{ v }}</label>{% endfor %}</div></fieldset>{% endmacro %}
+        {{ chips("topic", c.book.q_topic, c.book.topics, false) }}
+        <details class="more">
+          <summary>{{ c.book.more }}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+          {{ chips("age", c.book.q_age, c.book.ages, true) }}
+          {{ chips("place", c.book.q_place, c.book.places, true) }}
+        </details>
+      </form>
+      <div class="message" id="message">
+        <label for="msg">{{ c.book.preview }}</label>
+        <textarea id="msg" class="bubble" rows="3" autocomplete="off" aria-describedby="paste">{{ c.book.message.hello }}
+{{ c.book.message.ask }}</textarea>
+        <p class="acts"><a class="btn big" id="send-ig" href="https://ig.me/m/the_lactation_way" target="_blank" rel="noopener" data-send="ig">{{ c.book.send_ig }}</a><a class="btn big line" id="send-mail" href="mailto:{{ email }}?subject={{ c.book.message.subject|urlencode }}" data-send="mail">{{ c.book.send_mail }}</a></p>
+        <p class="status" role="status"></p>
+        <p class="fine" id="paste">{{ c.book.paste }}</p>
+      </div>
+    </div>
     <p class="or">{{ c.book.or }} <a class="sel" href="https://www.instagram.com/the_lactation_way/" target="_blank" rel="noopener">{{ handle }}</a> <span class="sel">{{ email }}</span></p>
     <div class="care"><h3>{{ c.book.care_title }}</h3><p>{{ c.book.care }}</p></div>
   </div>
@@ -156,6 +174,7 @@
 
 <nav class="thumb-bar" id="bar-book" aria-label="{{ c.ui.quick }}" hidden><a class="btn" href="#contact">{{ c.ui.book }}</a></nav>
 
+<script type="application/json" id="i18n">{{ jsdata }}</script>
 <script src="{{ r }}assets/site.js?v={{ v.js }}" defer></script>
 <script src="{{ r }}assets/count.js?v={{ v.count }}" defer data-to="{{ stats }}/count" data-host="{{ host }}" data-page="/{{ c.path }}"></script>
 </body>

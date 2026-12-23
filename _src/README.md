@@ -40,6 +40,7 @@ Only publish words that the parent has agreed to in writing.
 ## Privacy rules of this site
 
 - No cookies, no third-party files. The security policy in each page blocks them.
-- Visits are counted by `assets/count.js` with GoatCounter (address in `STATS` in `build.py`). Never count anything that says something about health. Every new event has to fit section 6 of the privacy policy.
+- Visits are counted by `assets/count.js` with GoatCounter (address in `STATS` in `build.py`). Never count anything that says something about health. Every new event has to fit section 7 of the privacy policy.
 - To see which post or profile brought someone, share links like `thelactationway.com/?from=instagram`.
+- The message builder runs only in the visitor's browser. The draft stays in the open tab (sessionStorage). If that ever changes, update the privacy policy first.
 - Photos carry the watermark. Never commit the original photo or the certificate.

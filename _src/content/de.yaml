@@ -68,21 +68,71 @@ faq:
     - {q: "Was kostet eine Beratung?", a: "Das hängt von der Art der Beratung ab und davon, ob ich zu dir komme oder wir uns online treffen. Schreib mir, dann nenne ich dir meine aktuellen Preise, bevor du buchst."}
     - {q: "Wie lange dauert eine Beratung?", a: "Das erste Treffen dauert meist 60 bis 90 Minuten. Folgetermine sind kürzer."}
     - {q: "Wie funktioniert die Online-Beratung?", a: "Wir treffen uns per Videocall zu einer Zeit, die dir passt. Du stillst dein Baby wie gewohnt, und wir besprechen deine Fragen."}
-    - {q: "Bietest du medizinische Hilfe an?", a: "Nein. Medizinische Hilfe geben nur Hebammen, Ärztinnen, Ärzte und anderes medizinisches Fachpersonal. Ich stelle keine Diagnosen, behandle nicht und verschreibe keine Medikamente."}
+    - {q: "Bietest du medizinische Hilfe an?", a: "Nein. Ich biete Stillberatung und Wissen rund ums Stillen. Medizinische Hilfe geben nur Hebammen, Ärztinnen, Ärzte und anderes medizinisches Fachpersonal. Ich stelle keine Diagnosen, behandle nicht und verschreibe keine Medikamente."}
 
 book:
   title: "Termin anfragen"
-  lead: "Schreib mir, wie alt dein Baby ist und was dich beschäftigt. Ich antworte mit freien Terminen und dem Preis."
+  lead: "Tippe an, was passt, und deine Nachricht schreibt sich von selbst. Ich antworte mit freien Terminen und dem Preis."
   lang_note: "Die Beratung ist auf Englisch, Tamil oder Sourashtra. Schreiben kannst du mir auf Deutsch."
-  send_ig: "Auf Instagram schreiben"
-  send_mail: "E-Mail schreiben"
-  subject: "Terminanfrage Stillberatung"
+  q_topic: "Was ist los?"
+  topics: {pain: "Schmerzen", latch: "Anlegen", supply: "Milchmenge", cluster: "Ständiges Stillen", pump: "Abpumpen oder Flasche", check: "Läuft alles gut?", pregnant: "Ich bin schwanger", partner: "Für meine Partnerin"}
+  more: "Alter und Ort ergänzen"
+  q_age: "Wie alt ist dein Baby?"
+  ages: {w1: "Erste Woche", w2: "Zweite Woche", w6: "2 bis 6 Wochen", m6: "6 Wochen bis 6 Monate", older: "Älter"}
+  q_place: "Wo sollen wir uns treffen?"
+  places: {home: "Zu Hause in Berlin", online: "Online"}
+  preview: "Deine Nachricht"
+  paste: "Der Knopf kopiert diesen Text. Halte im Chat das Textfeld gedrückt und tippe auf \"Einfügen\"."
+  send_ig: "Kopieren und zu Instagram"
+  send_mail: "Per E-Mail senden"
+  copied: "Kopiert. Halte im Chat mit mir das Textfeld gedrückt und tippe auf \"Einfügen\"."
+  added: "Hinzugefügt: {text}"
+  removed: "Entfernt: {text}"
+  empty: "Deine Nachricht ist leer. Schreib etwas oder tippe etwas an."
+  copy_failed: "Kopieren hat hier nicht geklappt. Der Text ist markiert: Tippe auf \"Kopieren\" und öffne dann Instagram."
+  mail_hint: "Falls sich kein E-Mail-Programm öffnet, kopiere die Nachricht und schreib an {email}."
+  mail_copied: "Deine Nachricht ist auch kopiert. Falls sich kein E-Mail-Programm öffnet, schreib an {email} und füge sie ein."
   or: "Oder du findest mich hier:"
   care_title: "Sorgst du dich um deine Gesundheit oder die deines Babys?"
   care: "Dann ruf bitte deine Hebamme oder Arztpraxis an. Medizinische Hilfe kann ich nicht geben. Im Notfall wähle die 112."
+  message:
+    subject: "Terminanfrage"
+    hello: "Hallo Neeraja, ich möchte gern einen Termin anfragen."
+    ask: "Wann hättest du Zeit?"
+    me:
+      pain: "Das Stillen tut mir weh."
+      latch: "Mein Baby dockt nicht gut an."
+      supply: "Ich mache mir Sorgen, dass meine Milch nicht reicht."
+      cluster: "Mein Baby will ständig an die Brust."
+      pump: "Ich hätte gern Hilfe beim Abpumpen oder mit der Flasche."
+      check: "Ich möchte wissen, ob das Stillen gut läuft."
+      pregnant: "Ich bin schwanger und möchte mich aufs Stillen vorbereiten."
+      w1: "Mein Baby ist noch keine Woche alt."
+      w2: "Mein Baby ist 1 bis 2 Wochen alt."
+      w6: "Mein Baby ist 2 bis 6 Wochen alt."
+      m6: "Mein Baby ist zwischen 6 Wochen und 6 Monaten alt."
+      older: "Mein Baby ist älter als 6 Monate."
+      home: "Ein Hausbesuch in Berlin wäre schön."
+      online: "Online passt mir gut."
+    partner:
+      partner: "Ich schreibe für meine Partnerin."
+      pain: "Das Stillen tut ihr weh."
+      latch: "Unser Baby dockt nicht gut an."
+      supply: "Sie macht sich Sorgen, dass ihre Milch nicht reicht."
+      cluster: "Unser Baby will ständig an die Brust."
+      pump: "Sie hätte gern Hilfe beim Abpumpen oder mit der Flasche."
+      check: "Wir möchten wissen, ob das Stillen gut läuft."
+      pregnant: "Sie ist schwanger, und wir möchten uns aufs Stillen vorbereiten."
+      w1: "Unser Baby ist noch keine Woche alt."
+      w2: "Unser Baby ist 1 bis 2 Wochen alt."
+      w6: "Unser Baby ist 2 bis 6 Wochen alt."
+      m6: "Unser Baby ist zwischen 6 Wochen und 6 Monaten alt."
+      older: "Unser Baby ist älter als 6 Monate."
+      home: "Ein Hausbesuch in Berlin wäre schön."
+      online: "Online passt uns gut."
 
 footer:
-  disclaimer: "Ich biete Stillberatung an, keine medizinische Hilfe. Die Informationen auf dieser Seite sind allgemein und ersetzen keine medizinische Beratung."
+  disclaimer: "Ich biete Stillberatung und Wissen rund ums Stillen an, keine medizinische Hilfe. Die Informationen auf dieser Seite sind allgemein und ersetzen keine medizinische Beratung."
   channel: "WhatsApp-Kanal"
   instagram: "Instagram"
   email: "E-Mail"
