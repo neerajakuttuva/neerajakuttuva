@@ -355,7 +355,7 @@
   var art = $(".art");
   if (art) {
     var draw = function () { art.classList.add("drawn"); };
-    if (!("IntersectionObserver" in window)) draw();
+    if (!("IntersectionObserver" in window) || window.matchMedia("(min-width: 821px)").matches) draw();      // beside the headline it starts at once
     else new IntersectionObserver(function (list, me) { if (list[list.length - 1].isIntersecting) { draw(); me.disconnect(); } }, { threshold: 0.45 }).observe(art);
   }
 

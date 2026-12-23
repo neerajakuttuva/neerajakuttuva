@@ -77,7 +77,8 @@
     </div>
     <svg class="art" viewBox="0 0 330 376" aria-hidden="true" focusable="false">
       <mask id="pen" maskUnits="userSpaceOnUse" x="-10" y="-10" width="350" height="396"><g class="pen">{% for s in strokes %}<path pathLength="1" class="s{{ loop.index }}" d="{{ s.d }}"/>{% endfor %}</g></mask>
-      <path class="ghost" id="ink" fill-rule="evenodd" d="{{ mark }}"/>
+      <defs><path id="ink" fill-rule="evenodd" d="{{ mark }}"/></defs>
+      <use class="ghost" href="#ink"/>
       <use class="ink" href="#ink" mask="url(#pen)"/>
     </svg>
   </div>

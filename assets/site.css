@@ -209,7 +209,7 @@ section { padding-block: clamp(58px, 8.2vw, 124px); }
 }
 
 /* low windows: both buttons stay on the first screen */
-@media (min-width: 1221px) and (max-height: 900px) { .hero h1 { max-width: none; font-size: min(5.6vw, 13.6vh); } }
+@media (min-width: 1221px) and (max-height: 1080px) { .hero h1 { max-width: none; font-size: min(5.6vw, 13.6vh, 5.25rem); } }
 @media (max-width: 560px) { .hero .acts { flex-wrap: nowrap; gap: 10px; } .hero .acts .btn.big { flex: 1 1 0; min-height: 56px; padding-inline: 6px; font-size: 1rem; } .hero-text { gap: 18px; } .art { width: min(82%, 320px); } }
 
 /* ---------- folds: closed on phones, open where there is room ---------- */
