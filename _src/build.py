@@ -20,6 +20,7 @@ ROOT = SRC.parent
 SITE = "https://thelactationway.com/"
 EMAIL = "neerajakuttuva@gmail.com"
 HANDLE = "@the_lactation_way"
+STATS = "https://thelactationway.goatcounter.com"      # visitor statistics, read by assets/count.js
 PUBLIC = ["en", "de"]            # languages that are linked and shown to search engines
 DRAFTS = ["ta"]                  # built if the file exists, but unlinked and hidden from search engines
 QUOTES = {"en": "“”", "de": "„“", "ta": "“”"}
@@ -87,7 +88,9 @@ def boot(root_page):
         # (and nobody is forwarded after pressing "back")
         js += ("try{if(performance.getEntriesByType('navigation')[0].type==='back_forward')l='en'}catch(x){}"
                "if(!l&&d.referrer.indexOf(location.origin)!==0&&/^de\\b/i.test(navigator.language||''))l='de';"
-               "if(l==='de'&&location.protocol.indexOf('http')===0)location.replace('/de/'+location.hash);")
+               "if(l==='de'&&location.protocol.indexOf('http')===0){var q=location.search;"
+               "if(!q&&d.referrer&&d.referrer.indexOf(location.origin)!==0)try{q='?from='+new URL(d.referrer).hostname}catch(x){}"
+               "window.tlwLeaving=1;location.replace('/de/'+q+location.hash)}")
     return js + "})(document,document.documentElement)"
 
 
@@ -96,7 +99,7 @@ def csp(*inline):
         return None
     hashes = " ".join("'sha256-" + base64.b64encode(hashlib.sha256(s.encode()).digest()).decode() + "'" for s in inline)
     return ("default-src 'none'; script-src 'self' " + hashes + "; style-src 'self'; img-src 'self' data:; "
-            "font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'")
+            "font-src 'self'; connect-src 'self' " + STATS + "; manifest-src 'self'; base-uri 'none'; form-action 'none'")
 
 
 def structured_data(c):
@@ -122,7 +125,7 @@ def path_of(svg):
     return Markup(re.search(r' d="([^"]+)"', (ROOT / "assets/img" / svg).read_text()).group(1))
 
 
-V = dict(css=stamp("assets/site.css"), js=stamp("assets/site.js"), icon=stamp("assets/img/favicon.svg"), face=stamp("assets/img/neeraja-face.webp"),
+V = dict(css=stamp("assets/site.css"), js=stamp("assets/site.js"), count=stamp("assets/count.js"), icon=stamp("assets/img/favicon.svg"), face=stamp("assets/img/neeraja-face.webp"),
          portrait=stamp("assets/img/neeraja.webp"), logo=stamp("assets/img/logo.webp"), guide=stamp("assets/img/guide-page-1.webp", "assets/img/guide-page-5.webp", "assets/img/guide-page-10.webp"))
 langs = {l: load(l) for l in PUBLIC + DRAFTS if (SRC / "content" / f"{l}.yaml").exists()}
 strokes = json.loads((SRC / "strokes.json").read_text())
@@ -148,7 +151,7 @@ for code, c in langs.items():
     r = "../" if c["path"] else ""
     shown = PUBLIC if code in PUBLIC else PUBLIC + [code]
     html = env.get_template("home.html.j2").render(
-        c=c, r=r, site=SITE, email=EMAIL, v=V, csp=csp(b), boot=Markup(b), noindex=code in DRAFTS,
+        c=c, r=r, site=SITE, host=SITE.split("/")[2], stats=STATS, email=EMAIL, v=V, csp=csp(b), boot=Markup(b), noindex=code in DRAFTS,
         public_langs=[dict(lang=l, path=langs[l]["path"]) for l in PUBLIC],
         switch=[dict(lang=l, name=langs[l]["name"], href=link(c["path"], langs[l]["path"])) for l in shown],
         share_lang="de" if code == "de" else "en", legal_lang="de" if code == "de" else "en", jsonld=script_json(structured_data(c)),
@@ -166,7 +169,7 @@ def fragment(name):
 
 
 def plain(page, tpl, title, r="", **more):
-    write(page, env.get_template(tpl).render(title=title, r=r, home=link("", ""), home_de=link("", "de/"), v=V, csp=csp(PLAIN_BOOT), boot=Markup(PLAIN_BOOT),
+    write(page, env.get_template(tpl).render(title=title, r=r, home=link("", ""), home_de=link("", "de/"), host=SITE.split("/")[2], stats=STATS, v=V, csp=csp(PLAIN_BOOT), boot=Markup(PLAIN_BOOT),
                                              mark_bold=path_of("mark-bold.svg"), **more))
 
 

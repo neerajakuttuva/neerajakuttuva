@@ -519,6 +519,7 @@ html:not(.js) .ask, html:not(.js) #paste { display: none; }
 .plain .foot-links { border: 0; padding: 0; }
 .plain .foot .wrap { gap: 12px; }
 html[data-show="de"] .t-en, html[data-show="en"] .t-de { display: none; }
+.count-state { display: block; margin-top: 10px; font-weight: 600; }
 .plain .back { margin-bottom: 28px; }
 .plain .t-de > h1, .plain .t-en > h1 { margin-top: 0; }
 .plain .lost { background: var(--f-lime); min-height: calc(100dvh - 76px); display: grid; align-content: center; padding-block: 56px; }
