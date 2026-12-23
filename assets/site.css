@@ -1,5 +1,5 @@
 /* The Lactation Way
-   Colours, typefaces and the drop come from Neeraja's guide "Your first 7 days of breastfeeding".
+   Colours and typefaces come from Neeraja's guide "Your first 7 days of breastfeeding".
    Every section is one flat field of colour, like a page of the guide.
    Built for one hand and a dim room: big targets, short lines, nothing that needs a mouse. */
 
@@ -97,7 +97,7 @@ button { font: inherit; color: inherit; }
 [hidden] { display: none !important; }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 6px; }
 .wrap { max-width: 1368px; margin-inline: auto; padding-left: max(var(--gut), env(safe-area-inset-left, 0px)); padding-right: max(var(--gut), env(safe-area-inset-right, 0px)); }
-section { padding-block: clamp(58px, 8.2vw, 124px); }
+section { padding-block: clamp(58px, 7vw, 96px); }
 .lead { font-size: clamp(1.125rem, 1.5vw, 1.3125rem); line-height: 1.5; max-width: 40em; }
 .fine { font-size: .9375rem; line-height: 1.5; color: var(--soft); }
 .intro-block { display: grid; gap: 18px; margin-bottom: clamp(32px, 4.5vw, 64px); }
@@ -444,9 +444,9 @@ html:not(.js) .ask, html:not(.js) #paste { display: none; }
 
 /* ---------- about ---------- */
 .about { background: var(--f-milk); }
-.about .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 40px clamp(40px, 7vw, 120px); align-items: center; }
+.about .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 40px clamp(40px, 7vw, 120px); align-items: start; }
 .about-text { display: grid; gap: clamp(32px, 3.6vw, 52px); max-width: 44rem; }
-.portrait { width: min(100%, 440px); justify-self: center; filter: var(--photo); -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; pointer-events: none; }
+.portrait { width: min(100%, 440px); border-radius: 50% 50% 5.5% 5.5% / 42.3% 42.3% 4.6% 4.6%; justify-self: center; filter: var(--photo); -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; pointer-events: none; }
 .face { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; pointer-events: none; }
 .letter { display: grid; gap: 18px; align-content: center; font-size: clamp(1.0625rem, 1.4vw, 1.25rem); line-height: 1.6; max-width: 42rem; }
 .letter h2 { margin-bottom: 14px; }
@@ -454,7 +454,7 @@ html:not(.js) .ask, html:not(.js) #paste { display: none; }
 .cert { display: grid; gap: 12px; padding-top: 20px; border-top: 3px solid var(--head); }
 @media (max-width: 820px) {
   .about .wrap { grid-template-columns: minmax(0, 1fr); }
-  .portrait { width: min(62%, 260px); }
+  .portrait { width: min(100%, 340px); }
 }
 
 /* ---------- voices (shown once there are testimonials) ---------- */
@@ -579,7 +579,7 @@ html[data-show="de"] .t-en, html[data-show="en"] .t-de { display: none; }
   .call { padding-bottom: 0; }
   .go { padding-top: 20px; }
   .dial { min-height: 64px; }
-  .portrait { width: 180px; }
+  .portrait { width: 280px; }
   .about .wrap { gap: 26px; }
   .letter { gap: 14px; }
   .warn { width: auto; margin-block: -6px 24px; }
